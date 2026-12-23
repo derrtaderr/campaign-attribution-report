@@ -1,0 +1,48 @@
+{
+ "recordedAt": "2026-12-07T05:51:54.230Z",
+ "portal": "12345678",
+ "request": "GET /crm/v3/objects/deals?limit=50&properties=...&propertiesWithHistory=dealstage&associations=companies",
+ "deal": {
+  "id": "300000000001",
+  "properties": {
+   "amount": "270000",
+   "closedate": "2026-11-17T00:00:00Z",
+   "createdate": "2026-12-07T05:51:11.626Z",
+   "dealname": "zz-demo-Oakhurst DAM platform",
+   "dealstage": "closedwon",
+   "hs_lastmodifieddate": "2026-12-07T05:51:15.371Z",
+   "hs_object_id": "300000000001",
+   "pipeline": "default",
+   "zz_demo_aa_created_at": "2026-03-27T00:00:00Z",
+   "zz_demo_aa_stage_history": "[{\"stage\":\"appointmentscheduled\",\"at\":\"2026-03-27T00:00:00.000Z\"},{\"stage\":\"qualifiedtobuy\",\"at\":\"2026-05-30T00:00:00.000Z\"},{\"stage\":\"presentationscheduled\",\"at\":\"2026-07-22T00:00:00.000Z\"},{\"stage\":\"decisionmakerboughtin\",\"at\":\"2026-09-01T00:00:00.000Z\"},{\"stage\":\"contractsent\",\"at\":\"2026-10-17T00:00:00.000Z\"},{\"stage\":\"closedwon\",\"at\":\"2026-11-17T00:00:00.000Z\"}]"
+  },
+  "propertiesWithHistory": {
+   "dealstage": [
+    {
+     "value": "closedwon",
+     "timestamp": "2026-12-07T05:51:11.626Z",
+     "sourceType": "INTEGRATION",
+     "sourceId": "10000001"
+    }
+   ]
+  },
+  "createdAt": "2026-12-07T05:51:11.626Z",
+  "updatedAt": "2026-12-07T05:51:15.371Z",
+  "archived": false,
+  "url": "https://app-na2.hubspot.com/contacts/12345678/record/0-3/300000000001",
+  "associations": {
+   "companies": {
+    "results": [
+     {
+      "id": "200000000001",
+      "type": "deal_to_company"
+     },
+     {
+      "id": "200000000001",
+      "type": "deal_to_company_unlabeled"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "_note": "Shapes follow HubSpot's published marketing events v3 reference (list events; contact participation breakdown). Not recorded from a portal: the test portal token lacks crm.objects.marketing_events.read.",
+  "GET /marketing/v3/marketing-events": { "results": [
+    { "objectId": "10000002", "eventName": "Brand ops live: rights at scale", "eventType": "WEBINAR", "externalEventId": "w-1", "startDateTime": "2026-03-10T16:00:00Z" },
+    { "objectId": "10000003", "eventName": "Digital Asset Summit 2026", "eventType": "CONFERENCE", "externalEventId": "e-1", "startDateTime": "2026-05-04T14:00:00Z" }
+  ] },
+  "breakdown": {
+    "701": { "results": [
+      { "id": "p1", "createdAt": "2026-03-01T12:00:00.000Z",
+        "associations": { "marketingEvent": { "externalAccountId": "1", "marketingEventId": "10000002", "externalEventId": "w-1", "name": "Brand ops live: rights at scale" }, "contact": { "contactId": "701", "email": "ana@acme.example.com" } },
+        "properties": { "occurredAt": 1773158400000, "attendanceState": "ATTENDED", "attendancePercentage": "85", "attendanceDurationSeconds": 3000 } },
+      { "id": "p2", "createdAt": "2026-04-20T12:00:00.000Z",
+        "associations": { "marketingEvent": { "externalAccountId": "1", "marketingEventId": "10000003", "externalEventId": "e-1", "name": "Digital Asset Summit 2026" }, "contact": { "contactId": "701", "email": "ana@acme.example.com" } },
+        "properties": { "occurredAt": "2026-05-04T15:00:00.000Z", "attendanceState": "CANCELLED" } }
+    ], "paging": { "next": { "after": "2" } } },
+    "701-page2": { "results": [
+      { "id": "p3", "createdAt": "2026-04-21T12:00:00.000Z",
+        "associations": { "marketingEvent": { "externalAccountId": "1", "marketingEventId": "10000003", "externalEventId": "e-1", "name": "Digital Asset Summit 2026" }, "contact": { "contactId": "701", "email": "ana@acme.example.com" } },
+        "properties": { "occurredAt": "2026-05-04T15:00:00.000Z", "attendanceState": "REGISTERED" } }
+    ] },
+    "702": { "results": [] }
+  }
+}

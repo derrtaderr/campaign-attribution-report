@@ -1,0 +1,10 @@
+{
+  "name": "campaign-attribution-report",
+  "version": "0.1.0",
+  "description": "A weekly report of which campaigns influenced your HubSpot deals, across the whole buying committee.",
+  "type": "module",
+  "bin": { "campaign-attribution-report": "bin/campaign-attribution-report.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "lint": "node scripts/lint.mjs" },
+  "license": "MIT"
+}

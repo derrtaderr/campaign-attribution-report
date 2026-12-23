@@ -1,0 +1,7522 @@
+{
+ "source": {
+  "kind": "fixture",
+  "seed": 42,
+  "note": "Generated demo data, not a real portal."
+ },
+ "asOf": "2026-12-01T00:00:00.000Z",
+ "stages": [
+  {
+   "id": "appointmentscheduled",
+   "label": "Appointment scheduled",
+   "order": 0,
+   "kind": "open"
+  },
+  {
+   "id": "qualifiedtobuy",
+   "label": "Qualified to buy",
+   "order": 1,
+   "kind": "open"
+  },
+  {
+   "id": "presentationscheduled",
+   "label": "Presentation scheduled",
+   "order": 2,
+   "kind": "open"
+  },
+  {
+   "id": "decisionmakerboughtin",
+   "label": "Decision maker bought in",
+   "order": 3,
+   "kind": "open"
+  },
+  {
+   "id": "contractsent",
+   "label": "Contract sent",
+   "order": 4,
+   "kind": "open"
+  },
+  {
+   "id": "closedwon",
+   "label": "Closed won",
+   "order": 5,
+   "kind": "won"
+  },
+  {
+   "id": "closedlost",
+   "label": "Closed lost",
+   "order": 6,
+   "kind": "lost"
+  }
+ ],
+ "companies": [
+  {
+   "id": "co-01",
+   "name": "zz-demo-Northwind Apparel",
+   "domain": "zz-demo-northwind-apparel.example.com",
+   "segment": "retail"
+  },
+  {
+   "id": "co-02",
+   "name": "zz-demo-Larkspur Beauty",
+   "domain": "zz-demo-larkspur-beauty.example.com",
+   "segment": "brand"
+  },
+  {
+   "id": "co-03",
+   "name": "zz-demo-Copperline Media",
+   "domain": "zz-demo-copperline-media.example.com",
+   "segment": "media"
+  },
+  {
+   "id": "co-04",
+   "name": "zz-demo-Bluefin Agency",
+   "domain": "zz-demo-bluefin-agency.example.com",
+   "segment": "agency"
+  },
+  {
+   "id": "co-05",
+   "name": "zz-demo-Harborview Foods",
+   "domain": "zz-demo-harborview-foods.example.com",
+   "segment": "brand"
+  },
+  {
+   "id": "co-06",
+   "name": "zz-demo-Quillstone Publishing",
+   "domain": "zz-demo-quillstone-publishing.example.com",
+   "segment": "media"
+  },
+  {
+   "id": "co-07",
+   "name": "zz-demo-Redfern Outdoor",
+   "domain": "zz-demo-redfern-outdoor.example.com",
+   "segment": "retail"
+  },
+  {
+   "id": "co-08",
+   "name": "zz-demo-Sablewood Studios",
+   "domain": "zz-demo-sablewood-studios.example.com",
+   "segment": "agency"
+  },
+  {
+   "id": "co-09",
+   "name": "zz-demo-Tidepool Cosmetics",
+   "domain": "zz-demo-tidepool-cosmetics.example.com",
+   "segment": "brand"
+  },
+  {
+   "id": "co-10",
+   "name": "zz-demo-Brightmoor Home",
+   "domain": "zz-demo-brightmoor-home.example.com",
+   "segment": "retail"
+  },
+  {
+   "id": "co-11",
+   "name": "zz-demo-Ironclad Sports",
+   "domain": "zz-demo-ironclad-sports.example.com",
+   "segment": "brand"
+  },
+  {
+   "id": "co-12",
+   "name": "zz-demo-Meridian Broadcast",
+   "domain": "zz-demo-meridian-broadcast.example.com",
+   "segment": "media"
+  },
+  {
+   "id": "co-13",
+   "name": "zz-demo-Foxglove Creative",
+   "domain": "zz-demo-foxglove-creative.example.com",
+   "segment": "agency"
+  },
+  {
+   "id": "co-14",
+   "name": "zz-demo-Kestrel Footwear",
+   "domain": "zz-demo-kestrel-footwear.example.com",
+   "segment": "retail"
+  },
+  {
+   "id": "co-15",
+   "name": "zz-demo-Lumen Beverages",
+   "domain": "zz-demo-lumen-beverages.example.com",
+   "segment": "brand"
+  },
+  {
+   "id": "co-16",
+   "name": "zz-demo-Oakhurst Grocers",
+   "domain": "zz-demo-oakhurst-grocers.example.com",
+   "segment": "retail"
+  },
+  {
+   "id": "co-17",
+   "name": "zz-demo-Pinecrest Toys",
+   "domain": "zz-demo-pinecrest-toys.example.com",
+   "segment": "brand"
+  },
+  {
+   "id": "co-18",
+   "name": "zz-demo-Riverstone Network",
+   "domain": "zz-demo-riverstone-network.example.com",
+   "segment": "media"
+  },
+  {
+   "id": "co-19",
+   "name": "zz-demo-Saffron Partners",
+   "domain": "zz-demo-saffron-partners.example.com",
+   "segment": "agency"
+  },
+  {
+   "id": "co-20",
+   "name": "zz-demo-Thistle Fashion",
+   "domain": "zz-demo-thistle-fashion.example.com",
+   "segment": "retail"
+  },
+  {
+   "id": "co-21",
+   "name": "zz-demo-Upland Motors",
+   "domain": "zz-demo-upland-motors.example.com",
+   "segment": "brand"
+  },
+  {
+   "id": "co-22",
+   "name": "zz-demo-Vantage Streaming",
+   "domain": "zz-demo-vantage-streaming.example.com",
+   "segment": "media"
+  },
+  {
+   "id": "co-23",
+   "name": "zz-demo-Wildrose Hotels",
+   "domain": "zz-demo-wildrose-hotels.example.com",
+   "segment": "brand"
+  },
+  {
+   "id": "co-24",
+   "name": "zz-demo-Yarrow Design Co",
+   "domain": "zz-demo-yarrow-design-co.example.com",
+   "segment": "agency"
+  },
+  {
+   "id": "co-25",
+   "name": "zz-demo-Alderbank Pharmacy",
+   "domain": "zz-demo-alderbank-pharmacy.example.com",
+   "segment": "retail"
+  },
+  {
+   "id": "co-26",
+   "name": "zz-demo-Birchfield Pet",
+   "domain": "zz-demo-birchfield-pet.example.com",
+   "segment": "brand"
+  },
+  {
+   "id": "co-27",
+   "name": "zz-demo-Cobalt Magazine Group",
+   "domain": "zz-demo-cobalt-magazine-group.example.com",
+   "segment": "media"
+  },
+  {
+   "id": "co-28",
+   "name": "zz-demo-Driftwood Interiors",
+   "domain": "zz-demo-driftwood-interiors.example.com",
+   "segment": "retail"
+  },
+  {
+   "id": "co-29",
+   "name": "zz-demo-Emberly Snacks",
+   "domain": "zz-demo-emberly-snacks.example.com",
+   "segment": "brand"
+  },
+  {
+   "id": "co-30",
+   "name": "zz-demo-Galeforce Digital",
+   "domain": "zz-demo-galeforce-digital.example.com",
+   "segment": "agency"
+  },
+  {
+   "id": "co-31",
+   "name": "zz-demo-Hollis Department Stores",
+   "domain": "zz-demo-hollis-department-stores.example.com",
+   "segment": "retail"
+  },
+  {
+   "id": "co-32",
+   "name": "zz-demo-Juniper Records",
+   "domain": "zz-demo-juniper-records.example.com",
+   "segment": "media"
+  }
+ ],
+ "contacts": [
+  {
+   "id": "ct-01-1",
+   "companyId": "co-01",
+   "firstname": "zz-demo-Nico",
+   "lastname": "Jensen",
+   "email": "nico.jensen1@zz-demo-northwind-apparel.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-01-2",
+   "companyId": "co-01",
+   "firstname": "zz-demo-Ana",
+   "lastname": "Haddad",
+   "email": "ana.haddad2@zz-demo-northwind-apparel.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-01-3",
+   "companyId": "co-01",
+   "firstname": "zz-demo-Quinn",
+   "lastname": "Abara",
+   "email": "quinn.abara3@zz-demo-northwind-apparel.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-01-4",
+   "companyId": "co-01",
+   "firstname": "zz-demo-Leo",
+   "lastname": "Abara",
+   "email": "leo.abara4@zz-demo-northwind-apparel.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-01-5",
+   "companyId": "co-01",
+   "firstname": "zz-demo-Femi",
+   "lastname": "Abara",
+   "email": "femi.abara5@zz-demo-northwind-apparel.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-01-6",
+   "companyId": "co-01",
+   "firstname": "zz-demo-Dev",
+   "lastname": "Moreau",
+   "email": "dev.moreau6@zz-demo-northwind-apparel.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-02-1",
+   "companyId": "co-02",
+   "firstname": "zz-demo-Quinn",
+   "lastname": "Lindqvist",
+   "email": "quinn.lindqvist1@zz-demo-larkspur-beauty.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-02-2",
+   "companyId": "co-02",
+   "firstname": "zz-demo-Tara",
+   "lastname": "Okafor",
+   "email": "tara.okafor2@zz-demo-larkspur-beauty.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-02-3",
+   "companyId": "co-02",
+   "firstname": "zz-demo-Isla",
+   "lastname": "Ito",
+   "email": "isla.ito3@zz-demo-larkspur-beauty.example.com",
+   "role": "Content manager"
+  },
+  {
+   "id": "ct-02-4",
+   "companyId": "co-02",
+   "firstname": "zz-demo-Femi",
+   "lastname": "Brandt",
+   "email": "femi.brandt4@zz-demo-larkspur-beauty.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-02-5",
+   "companyId": "co-02",
+   "firstname": "zz-demo-Nico",
+   "lastname": "Fong",
+   "email": "nico.fong5@zz-demo-larkspur-beauty.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-02-6",
+   "companyId": "co-02",
+   "firstname": "zz-demo-Priya",
+   "lastname": "Okafor",
+   "email": "priya.okafor6@zz-demo-larkspur-beauty.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-02-7",
+   "companyId": "co-02",
+   "firstname": "zz-demo-Ben",
+   "lastname": "Haddad",
+   "email": "ben.haddad7@zz-demo-larkspur-beauty.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-03-1",
+   "companyId": "co-03",
+   "firstname": "zz-demo-Sven",
+   "lastname": "Moreau",
+   "email": "sven.moreau1@zz-demo-copperline-media.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-03-2",
+   "companyId": "co-03",
+   "firstname": "zz-demo-Isla",
+   "lastname": "Castillo",
+   "email": "isla.castillo2@zz-demo-copperline-media.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-03-3",
+   "companyId": "co-03",
+   "firstname": "zz-demo-Rosa",
+   "lastname": "Ito",
+   "email": "rosa.ito3@zz-demo-copperline-media.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-03-4",
+   "companyId": "co-03",
+   "firstname": "zz-demo-Quinn",
+   "lastname": "Okafor",
+   "email": "quinn.okafor4@zz-demo-copperline-media.example.com",
+   "role": "Content manager"
+  },
+  {
+   "id": "ct-03-5",
+   "companyId": "co-03",
+   "firstname": "zz-demo-Jonas",
+   "lastname": "Castillo",
+   "email": "jonas.castillo5@zz-demo-copperline-media.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-03-6",
+   "companyId": "co-03",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Moreau",
+   "email": "maya.moreau6@zz-demo-copperline-media.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-04-1",
+   "companyId": "co-04",
+   "firstname": "zz-demo-Rosa",
+   "lastname": "Kowalski",
+   "email": "rosa.kowalski1@zz-demo-bluefin-agency.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-04-2",
+   "companyId": "co-04",
+   "firstname": "zz-demo-Isla",
+   "lastname": "Haddad",
+   "email": "isla.haddad2@zz-demo-bluefin-agency.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-04-3",
+   "companyId": "co-04",
+   "firstname": "zz-demo-Sam",
+   "lastname": "Vendor",
+   "email": "sam.vendor3@zz-demo-assetvault.example.com",
+   "role": "Internal: solutions engineer"
+  },
+  {
+   "id": "ct-05-1",
+   "companyId": "co-05",
+   "firstname": "zz-demo-Chloe",
+   "lastname": "Kowalski",
+   "email": "chloe.kowalski1@zz-demo-harborview-foods.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-05-2",
+   "companyId": "co-05",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Ito",
+   "email": "maya.ito2@zz-demo-harborview-foods.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-05-3",
+   "companyId": "co-05",
+   "firstname": "zz-demo-Elif",
+   "lastname": "Okafor",
+   "email": "elif.okafor3@zz-demo-harborview-foods.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-05-4",
+   "companyId": "co-05",
+   "firstname": "zz-demo-Kira",
+   "lastname": "Lindqvist",
+   "email": "kira.lindqvist4@zz-demo-harborview-foods.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-05-5",
+   "companyId": "co-05",
+   "firstname": "zz-demo-Ana",
+   "lastname": "Petrov",
+   "email": "ana.petrov5@zz-demo-harborview-foods.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-05-6",
+   "companyId": "co-05",
+   "firstname": "zz-demo-Leo",
+   "lastname": "Eriksen",
+   "email": "leo.eriksen6@zz-demo-harborview-foods.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-05-7",
+   "companyId": "co-05",
+   "firstname": "zz-demo-Ana",
+   "lastname": "Fong",
+   "email": "ana.fong7@zz-demo-harborview-foods.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-06-1",
+   "companyId": "co-06",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Fong",
+   "email": "maya.fong1@zz-demo-quillstone-publishing.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-06-2",
+   "companyId": "co-06",
+   "firstname": "zz-demo-Jonas",
+   "lastname": "Ito",
+   "email": "jonas.ito2@zz-demo-quillstone-publishing.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-06-3",
+   "companyId": "co-06",
+   "firstname": "zz-demo-Tara",
+   "lastname": "Castillo",
+   "email": "tara.castillo3@zz-demo-quillstone-publishing.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-06-4",
+   "companyId": "co-06",
+   "firstname": "zz-demo-Leo",
+   "lastname": "Brandt",
+   "email": "leo.brandt4@zz-demo-quillstone-publishing.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-06-5",
+   "companyId": "co-06",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Moreau",
+   "email": "maya.moreau5@zz-demo-quillstone-publishing.example.com",
+   "role": "Content manager"
+  },
+  {
+   "id": "ct-06-6",
+   "companyId": "co-06",
+   "firstname": "zz-demo-Isla",
+   "lastname": "Jensen",
+   "email": "isla.jensen6@zz-demo-quillstone-publishing.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-07-1",
+   "companyId": "co-07",
+   "firstname": "zz-demo-Isla",
+   "lastname": "Castillo",
+   "email": "isla.castillo1@zz-demo-redfern-outdoor.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-07-2",
+   "companyId": "co-07",
+   "firstname": "zz-demo-Ana",
+   "lastname": "Lindqvist",
+   "email": "ana.lindqvist2@zz-demo-redfern-outdoor.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-07-3",
+   "companyId": "co-07",
+   "firstname": "zz-demo-Hugo",
+   "lastname": "Fong",
+   "email": "hugo.fong3@zz-demo-redfern-outdoor.example.com",
+   "role": "Content manager"
+  },
+  {
+   "id": "ct-07-4",
+   "companyId": "co-07",
+   "firstname": "zz-demo-Ana",
+   "lastname": "Castillo",
+   "email": "ana.castillo4@zz-demo-redfern-outdoor.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-07-5",
+   "companyId": "co-07",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Eriksen",
+   "email": "maya.eriksen5@zz-demo-redfern-outdoor.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-08-1",
+   "companyId": "co-08",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Garza",
+   "email": "maya.garza1@zz-demo-sablewood-studios.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-08-2",
+   "companyId": "co-08",
+   "firstname": "zz-demo-Quinn",
+   "lastname": "Dubois",
+   "email": "quinn.dubois2@zz-demo-sablewood-studios.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-08-3",
+   "companyId": "co-08",
+   "firstname": "zz-demo-Isla",
+   "lastname": "Brandt",
+   "email": "isla.brandt3@zz-demo-sablewood-studios.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-08-4",
+   "companyId": "co-08",
+   "firstname": "zz-demo-Sven",
+   "lastname": "Dubois",
+   "email": "sven.dubois4@zz-demo-sablewood-studios.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-08-5",
+   "companyId": "co-08",
+   "firstname": "zz-demo-Elif",
+   "lastname": "Jensen",
+   "email": "elif.jensen5@zz-demo-sablewood-studios.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-08-6",
+   "companyId": "co-08",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Ito",
+   "email": "maya.ito6@zz-demo-sablewood-studios.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-08-7",
+   "companyId": "co-08",
+   "firstname": "zz-demo-Isla",
+   "lastname": "Garza",
+   "email": "isla.garza7@zz-demo-sablewood-studios.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-08-8",
+   "companyId": "co-08",
+   "firstname": "zz-demo-Hugo",
+   "lastname": "Garza",
+   "email": "hugo.garza8@zz-demo-sablewood-studios.example.com",
+   "role": "Content manager"
+  },
+  {
+   "id": "ct-09-1",
+   "companyId": "co-09",
+   "firstname": "zz-demo-Ana",
+   "lastname": "Castillo",
+   "email": "ana.castillo1@zz-demo-tidepool-cosmetics.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-09-2",
+   "companyId": "co-09",
+   "firstname": "zz-demo-Omar",
+   "lastname": "Castillo",
+   "email": "omar.castillo2@zz-demo-tidepool-cosmetics.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-09-3",
+   "companyId": "co-09",
+   "firstname": "zz-demo-Elif",
+   "lastname": "Castillo",
+   "email": "elif.castillo3@zz-demo-tidepool-cosmetics.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-09-4",
+   "companyId": "co-09",
+   "firstname": "zz-demo-Hugo",
+   "lastname": "Petrov",
+   "email": "hugo.petrov4@zz-demo-tidepool-cosmetics.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-09-5",
+   "companyId": "co-09",
+   "firstname": "zz-demo-Jonas",
+   "lastname": "Lindqvist",
+   "email": "jonas.lindqvist5@zz-demo-tidepool-cosmetics.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-09-6",
+   "companyId": "co-09",
+   "firstname": "zz-demo-Rosa",
+   "lastname": "Moreau",
+   "email": "rosa.moreau6@zz-demo-tidepool-cosmetics.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-09-7",
+   "companyId": "co-09",
+   "firstname": "zz-demo-Femi",
+   "lastname": "Nakamura",
+   "email": "femi.nakamura7@zz-demo-tidepool-cosmetics.example.com",
+   "role": "Content manager"
+  },
+  {
+   "id": "ct-10-1",
+   "companyId": "co-10",
+   "firstname": "zz-demo-Leo",
+   "lastname": "Okafor",
+   "email": "leo.okafor1@zz-demo-brightmoor-home.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-10-2",
+   "companyId": "co-10",
+   "firstname": "zz-demo-Omar",
+   "lastname": "Moreau",
+   "email": "omar.moreau2@zz-demo-brightmoor-home.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-10-3",
+   "companyId": "co-10",
+   "firstname": "zz-demo-Quinn",
+   "lastname": "Lindqvist",
+   "email": "quinn.lindqvist3@zz-demo-brightmoor-home.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-10-4",
+   "companyId": "co-10",
+   "firstname": "zz-demo-Omar",
+   "lastname": "Dubois",
+   "email": "omar.dubois4@zz-demo-brightmoor-home.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-11-1",
+   "companyId": "co-11",
+   "firstname": "zz-demo-Ben",
+   "lastname": "Abara",
+   "email": "ben.abara1@zz-demo-ironclad-sports.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-11-2",
+   "companyId": "co-11",
+   "firstname": "zz-demo-Priya",
+   "lastname": "Brandt",
+   "email": "priya.brandt2@zz-demo-ironclad-sports.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-11-3",
+   "companyId": "co-11",
+   "firstname": "zz-demo-Ana",
+   "lastname": "Brandt",
+   "email": "ana.brandt3@zz-demo-ironclad-sports.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-11-4",
+   "companyId": "co-11",
+   "firstname": "zz-demo-Femi",
+   "lastname": "Haddad",
+   "email": "femi.haddad4@zz-demo-ironclad-sports.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-11-5",
+   "companyId": "co-11",
+   "firstname": "zz-demo-Jonas",
+   "lastname": "Brandt",
+   "email": "jonas.brandt5@zz-demo-ironclad-sports.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-11-6",
+   "companyId": "co-11",
+   "firstname": "zz-demo-Omar",
+   "lastname": "Petrov",
+   "email": "omar.petrov6@zz-demo-ironclad-sports.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-11-7",
+   "companyId": "co-11",
+   "firstname": "zz-demo-Jonas",
+   "lastname": "Haddad",
+   "email": "jonas.haddad7@zz-demo-ironclad-sports.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-12-1",
+   "companyId": "co-12",
+   "firstname": "zz-demo-Tara",
+   "lastname": "Eriksen",
+   "email": "tara.eriksen1@zz-demo-meridian-broadcast.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-12-2",
+   "companyId": "co-12",
+   "firstname": "zz-demo-Grace",
+   "lastname": "Lindqvist",
+   "email": "grace.lindqvist2@zz-demo-meridian-broadcast.example.com",
+   "role": "Content manager"
+  },
+  {
+   "id": "ct-12-3",
+   "companyId": "co-12",
+   "firstname": "zz-demo-Elif",
+   "lastname": "Okafor",
+   "email": "elif.okafor3@zz-demo-meridian-broadcast.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-12-4",
+   "companyId": "co-12",
+   "firstname": "zz-demo-Kira",
+   "lastname": "Lindqvist",
+   "email": "kira.lindqvist4@zz-demo-meridian-broadcast.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-12-5",
+   "companyId": "co-12",
+   "firstname": "zz-demo-Chloe",
+   "lastname": "Okafor",
+   "email": "chloe.okafor5@zz-demo-meridian-broadcast.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-12-6",
+   "companyId": "co-12",
+   "firstname": "zz-demo-Kira",
+   "lastname": "Castillo",
+   "email": "kira.castillo6@zz-demo-meridian-broadcast.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-13-1",
+   "companyId": "co-13",
+   "firstname": "zz-demo-Leo",
+   "lastname": "Abara",
+   "email": "leo.abara1@zz-demo-foxglove-creative.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-13-2",
+   "companyId": "co-13",
+   "firstname": "zz-demo-Dev",
+   "lastname": "Kowalski",
+   "email": "dev.kowalski2@zz-demo-foxglove-creative.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-13-3",
+   "companyId": "co-13",
+   "firstname": "zz-demo-Rosa",
+   "lastname": "Eriksen",
+   "email": "rosa.eriksen3@zz-demo-foxglove-creative.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-13-4",
+   "companyId": "co-13",
+   "firstname": "zz-demo-Leo",
+   "lastname": "Fong",
+   "email": "leo.fong4@zz-demo-foxglove-creative.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-13-5",
+   "companyId": "co-13",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Brandt",
+   "email": "maya.brandt5@zz-demo-foxglove-creative.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-14-1",
+   "companyId": "co-14",
+   "firstname": "zz-demo-Elif",
+   "lastname": "Brandt",
+   "email": "elif.brandt1@zz-demo-kestrel-footwear.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-14-2",
+   "companyId": "co-14",
+   "firstname": "zz-demo-Rosa",
+   "lastname": "Garza",
+   "email": "rosa.garza2@zz-demo-kestrel-footwear.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-14-3",
+   "companyId": "co-14",
+   "firstname": "zz-demo-Nico",
+   "lastname": "Lindqvist",
+   "email": "nico.lindqvist3@zz-demo-kestrel-footwear.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-14-4",
+   "companyId": "co-14",
+   "firstname": "zz-demo-Jonas",
+   "lastname": "Nakamura",
+   "email": "jonas.nakamura4@zz-demo-kestrel-footwear.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-15-1",
+   "companyId": "co-15",
+   "firstname": "zz-demo-Chloe",
+   "lastname": "Dubois",
+   "email": "chloe.dubois1@zz-demo-lumen-beverages.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-15-2",
+   "companyId": "co-15",
+   "firstname": "zz-demo-Chloe",
+   "lastname": "Eriksen",
+   "email": "chloe.eriksen2@zz-demo-lumen-beverages.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-15-3",
+   "companyId": "co-15",
+   "firstname": "zz-demo-Priya",
+   "lastname": "Abara",
+   "email": "priya.abara3@zz-demo-lumen-beverages.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-15-4",
+   "companyId": "co-15",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Okafor",
+   "email": "maya.okafor4@zz-demo-lumen-beverages.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-15-5",
+   "companyId": "co-15",
+   "firstname": "zz-demo-Tara",
+   "lastname": "Jensen",
+   "email": "tara.jensen5@zz-demo-lumen-beverages.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-15-6",
+   "companyId": "co-15",
+   "firstname": "zz-demo-Sam",
+   "lastname": "Vendor",
+   "email": "sam.vendor14@zz-demo-assetvault.example.com",
+   "role": "Internal: solutions engineer"
+  },
+  {
+   "id": "ct-16-1",
+   "companyId": "co-16",
+   "firstname": "zz-demo-Jonas",
+   "lastname": "Eriksen",
+   "email": "jonas.eriksen1@zz-demo-oakhurst-grocers.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-16-2",
+   "companyId": "co-16",
+   "firstname": "zz-demo-Elif",
+   "lastname": "Abara",
+   "email": "elif.abara2@zz-demo-oakhurst-grocers.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-16-3",
+   "companyId": "co-16",
+   "firstname": "zz-demo-Kira",
+   "lastname": "Dubois",
+   "email": "kira.dubois3@zz-demo-oakhurst-grocers.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-17-1",
+   "companyId": "co-17",
+   "firstname": "zz-demo-Femi",
+   "lastname": "Lindqvist",
+   "email": "femi.lindqvist1@zz-demo-pinecrest-toys.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-17-2",
+   "companyId": "co-17",
+   "firstname": "zz-demo-Ben",
+   "lastname": "Brandt",
+   "email": "ben.brandt2@zz-demo-pinecrest-toys.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-17-3",
+   "companyId": "co-17",
+   "firstname": "zz-demo-Nico",
+   "lastname": "Jensen",
+   "email": "nico.jensen3@zz-demo-pinecrest-toys.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-17-4",
+   "companyId": "co-17",
+   "firstname": "zz-demo-Hugo",
+   "lastname": "Abara",
+   "email": "hugo.abara4@zz-demo-pinecrest-toys.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-17-5",
+   "companyId": "co-17",
+   "firstname": "zz-demo-Quinn",
+   "lastname": "Lindqvist",
+   "email": "quinn.lindqvist5@zz-demo-pinecrest-toys.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-17-6",
+   "companyId": "co-17",
+   "firstname": "zz-demo-Nico",
+   "lastname": "Lindqvist",
+   "email": "nico.lindqvist6@zz-demo-pinecrest-toys.example.com",
+   "role": "Content manager"
+  },
+  {
+   "id": "ct-18-1",
+   "companyId": "co-18",
+   "firstname": "zz-demo-Ana",
+   "lastname": "Fong",
+   "email": "ana.fong1@zz-demo-riverstone-network.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-18-2",
+   "companyId": "co-18",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Abara",
+   "email": "maya.abara2@zz-demo-riverstone-network.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-18-3",
+   "companyId": "co-18",
+   "firstname": "zz-demo-Sven",
+   "lastname": "Lindqvist",
+   "email": "sven.lindqvist3@zz-demo-riverstone-network.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-18-4",
+   "companyId": "co-18",
+   "firstname": "zz-demo-Hugo",
+   "lastname": "Dubois",
+   "email": "hugo.dubois4@zz-demo-riverstone-network.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-18-5",
+   "companyId": "co-18",
+   "firstname": "zz-demo-Tara",
+   "lastname": "Castillo",
+   "email": "tara.castillo5@zz-demo-riverstone-network.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-19-1",
+   "companyId": "co-19",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Nakamura",
+   "email": "maya.nakamura1@zz-demo-saffron-partners.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-19-2",
+   "companyId": "co-19",
+   "firstname": "zz-demo-Sven",
+   "lastname": "Brandt",
+   "email": "sven.brandt2@zz-demo-saffron-partners.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-19-3",
+   "companyId": "co-19",
+   "firstname": "zz-demo-Grace",
+   "lastname": "Moreau",
+   "email": "grace.moreau3@zz-demo-saffron-partners.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-20-1",
+   "companyId": "co-20",
+   "firstname": "zz-demo-Elif",
+   "lastname": "Nakamura",
+   "email": "elif.nakamura1@zz-demo-thistle-fashion.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-20-2",
+   "companyId": "co-20",
+   "firstname": "zz-demo-Hugo",
+   "lastname": "Kowalski",
+   "email": "hugo.kowalski2@zz-demo-thistle-fashion.example.com",
+   "role": "Content manager"
+  },
+  {
+   "id": "ct-20-3",
+   "companyId": "co-20",
+   "firstname": "zz-demo-Elif",
+   "lastname": "Petrov",
+   "email": "elif.petrov3@zz-demo-thistle-fashion.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-20-4",
+   "companyId": "co-20",
+   "firstname": "zz-demo-Tara",
+   "lastname": "Haddad",
+   "email": "tara.haddad4@zz-demo-thistle-fashion.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-20-5",
+   "companyId": "co-20",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Nakamura",
+   "email": "maya.nakamura5@zz-demo-thistle-fashion.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-20-6",
+   "companyId": "co-20",
+   "firstname": "zz-demo-Elif",
+   "lastname": "Haddad",
+   "email": "elif.haddad6@zz-demo-thistle-fashion.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-21-1",
+   "companyId": "co-21",
+   "firstname": "zz-demo-Nico",
+   "lastname": "Haddad",
+   "email": "nico.haddad1@zz-demo-upland-motors.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-21-2",
+   "companyId": "co-21",
+   "firstname": "zz-demo-Sven",
+   "lastname": "Eriksen",
+   "email": "sven.eriksen2@zz-demo-upland-motors.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-21-3",
+   "companyId": "co-21",
+   "firstname": "zz-demo-Tara",
+   "lastname": "Castillo",
+   "email": "tara.castillo3@zz-demo-upland-motors.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-21-4",
+   "companyId": "co-21",
+   "firstname": "zz-demo-Nico",
+   "lastname": "Haddad",
+   "email": "nico.haddad4@zz-demo-upland-motors.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-21-5",
+   "companyId": "co-21",
+   "firstname": "zz-demo-Jonas",
+   "lastname": "Garza",
+   "email": "jonas.garza5@zz-demo-upland-motors.example.com",
+   "role": "Content manager"
+  },
+  {
+   "id": "ct-21-6",
+   "companyId": "co-21",
+   "firstname": "zz-demo-Jonas",
+   "lastname": "Eriksen",
+   "email": "jonas.eriksen6@zz-demo-upland-motors.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-22-1",
+   "companyId": "co-22",
+   "firstname": "zz-demo-Kira",
+   "lastname": "Jensen",
+   "email": "kira.jensen1@zz-demo-vantage-streaming.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-22-2",
+   "companyId": "co-22",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Castillo",
+   "email": "maya.castillo2@zz-demo-vantage-streaming.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-22-3",
+   "companyId": "co-22",
+   "firstname": "zz-demo-Femi",
+   "lastname": "Nakamura",
+   "email": "femi.nakamura3@zz-demo-vantage-streaming.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-22-4",
+   "companyId": "co-22",
+   "firstname": "zz-demo-Leo",
+   "lastname": "Okafor",
+   "email": "leo.okafor4@zz-demo-vantage-streaming.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-22-5",
+   "companyId": "co-22",
+   "firstname": "zz-demo-Quinn",
+   "lastname": "Garza",
+   "email": "quinn.garza5@zz-demo-vantage-streaming.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-22-6",
+   "companyId": "co-22",
+   "firstname": "zz-demo-Jonas",
+   "lastname": "Moreau",
+   "email": "jonas.moreau6@zz-demo-vantage-streaming.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-22-7",
+   "companyId": "co-22",
+   "firstname": "zz-demo-Tara",
+   "lastname": "Kowalski",
+   "email": "tara.kowalski7@zz-demo-vantage-streaming.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-23-1",
+   "companyId": "co-23",
+   "firstname": "zz-demo-Sven",
+   "lastname": "Haddad",
+   "email": "sven.haddad1@zz-demo-wildrose-hotels.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-23-2",
+   "companyId": "co-23",
+   "firstname": "zz-demo-Ana",
+   "lastname": "Petrov",
+   "email": "ana.petrov2@zz-demo-wildrose-hotels.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-23-3",
+   "companyId": "co-23",
+   "firstname": "zz-demo-Femi",
+   "lastname": "Abara",
+   "email": "femi.abara3@zz-demo-wildrose-hotels.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-24-1",
+   "companyId": "co-24",
+   "firstname": "zz-demo-Femi",
+   "lastname": "Dubois",
+   "email": "femi.dubois1@zz-demo-yarrow-design-co.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-24-2",
+   "companyId": "co-24",
+   "firstname": "zz-demo-Kira",
+   "lastname": "Okafor",
+   "email": "kira.okafor2@zz-demo-yarrow-design-co.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-24-3",
+   "companyId": "co-24",
+   "firstname": "zz-demo-Quinn",
+   "lastname": "Dubois",
+   "email": "quinn.dubois3@zz-demo-yarrow-design-co.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-24-4",
+   "companyId": "co-24",
+   "firstname": "zz-demo-Ana",
+   "lastname": "Moreau",
+   "email": "ana.moreau4@zz-demo-yarrow-design-co.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-24-5",
+   "companyId": "co-24",
+   "firstname": "zz-demo-Jonas",
+   "lastname": "Jensen",
+   "email": "jonas.jensen5@zz-demo-yarrow-design-co.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-25-1",
+   "companyId": "co-25",
+   "firstname": "zz-demo-Kira",
+   "lastname": "Castillo",
+   "email": "kira.castillo1@zz-demo-alderbank-pharmacy.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-25-2",
+   "companyId": "co-25",
+   "firstname": "zz-demo-Priya",
+   "lastname": "Garza",
+   "email": "priya.garza2@zz-demo-alderbank-pharmacy.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-25-3",
+   "companyId": "co-25",
+   "firstname": "zz-demo-Chloe",
+   "lastname": "Dubois",
+   "email": "chloe.dubois3@zz-demo-alderbank-pharmacy.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-25-4",
+   "companyId": "co-25",
+   "firstname": "zz-demo-Hugo",
+   "lastname": "Okafor",
+   "email": "hugo.okafor4@zz-demo-alderbank-pharmacy.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-25-5",
+   "companyId": "co-25",
+   "firstname": "zz-demo-Ben",
+   "lastname": "Garza",
+   "email": "ben.garza5@zz-demo-alderbank-pharmacy.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-25-6",
+   "companyId": "co-25",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Haddad",
+   "email": "maya.haddad6@zz-demo-alderbank-pharmacy.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-26-1",
+   "companyId": "co-26",
+   "firstname": "zz-demo-Hugo",
+   "lastname": "Ito",
+   "email": "hugo.ito1@zz-demo-birchfield-pet.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-26-2",
+   "companyId": "co-26",
+   "firstname": "zz-demo-Leo",
+   "lastname": "Haddad",
+   "email": "leo.haddad2@zz-demo-birchfield-pet.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-26-3",
+   "companyId": "co-26",
+   "firstname": "zz-demo-Priya",
+   "lastname": "Brandt",
+   "email": "priya.brandt3@zz-demo-birchfield-pet.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-26-4",
+   "companyId": "co-26",
+   "firstname": "zz-demo-Sam",
+   "lastname": "Vendor",
+   "email": "sam.vendor25@zz-demo-assetvault.example.com",
+   "role": "Internal: solutions engineer"
+  },
+  {
+   "id": "ct-27-1",
+   "companyId": "co-27",
+   "firstname": "zz-demo-Dev",
+   "lastname": "Castillo",
+   "email": "dev.castillo1@zz-demo-cobalt-magazine-group.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-27-2",
+   "companyId": "co-27",
+   "firstname": "zz-demo-Nico",
+   "lastname": "Garza",
+   "email": "nico.garza2@zz-demo-cobalt-magazine-group.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-27-3",
+   "companyId": "co-27",
+   "firstname": "zz-demo-Dev",
+   "lastname": "Haddad",
+   "email": "dev.haddad3@zz-demo-cobalt-magazine-group.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-27-4",
+   "companyId": "co-27",
+   "firstname": "zz-demo-Kira",
+   "lastname": "Haddad",
+   "email": "kira.haddad4@zz-demo-cobalt-magazine-group.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-28-1",
+   "companyId": "co-28",
+   "firstname": "zz-demo-Elif",
+   "lastname": "Ito",
+   "email": "elif.ito1@zz-demo-driftwood-interiors.example.com",
+   "role": "Content manager"
+  },
+  {
+   "id": "ct-28-2",
+   "companyId": "co-28",
+   "firstname": "zz-demo-Sven",
+   "lastname": "Ito",
+   "email": "sven.ito2@zz-demo-driftwood-interiors.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-28-3",
+   "companyId": "co-28",
+   "firstname": "zz-demo-Quinn",
+   "lastname": "Dubois",
+   "email": "quinn.dubois3@zz-demo-driftwood-interiors.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-28-4",
+   "companyId": "co-28",
+   "firstname": "zz-demo-Tara",
+   "lastname": "Jensen",
+   "email": "tara.jensen4@zz-demo-driftwood-interiors.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-28-5",
+   "companyId": "co-28",
+   "firstname": "zz-demo-Tara",
+   "lastname": "Nakamura",
+   "email": "tara.nakamura5@zz-demo-driftwood-interiors.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-29-1",
+   "companyId": "co-29",
+   "firstname": "zz-demo-Elif",
+   "lastname": "Moreau",
+   "email": "elif.moreau1@zz-demo-emberly-snacks.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-29-2",
+   "companyId": "co-29",
+   "firstname": "zz-demo-Elif",
+   "lastname": "Brandt",
+   "email": "elif.brandt2@zz-demo-emberly-snacks.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-29-3",
+   "companyId": "co-29",
+   "firstname": "zz-demo-Elif",
+   "lastname": "Dubois",
+   "email": "elif.dubois3@zz-demo-emberly-snacks.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-30-1",
+   "companyId": "co-30",
+   "firstname": "zz-demo-Quinn",
+   "lastname": "Ito",
+   "email": "quinn.ito1@zz-demo-galeforce-digital.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-30-2",
+   "companyId": "co-30",
+   "firstname": "zz-demo-Chloe",
+   "lastname": "Nakamura",
+   "email": "chloe.nakamura2@zz-demo-galeforce-digital.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-30-3",
+   "companyId": "co-30",
+   "firstname": "zz-demo-Rosa",
+   "lastname": "Petrov",
+   "email": "rosa.petrov3@zz-demo-galeforce-digital.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-30-4",
+   "companyId": "co-30",
+   "firstname": "zz-demo-Kira",
+   "lastname": "Dubois",
+   "email": "kira.dubois4@zz-demo-galeforce-digital.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-30-5",
+   "companyId": "co-30",
+   "firstname": "zz-demo-Maya",
+   "lastname": "Petrov",
+   "email": "maya.petrov5@zz-demo-galeforce-digital.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-30-6",
+   "companyId": "co-30",
+   "firstname": "zz-demo-Sven",
+   "lastname": "Garza",
+   "email": "sven.garza6@zz-demo-galeforce-digital.example.com",
+   "role": "Content manager"
+  },
+  {
+   "id": "ct-30-7",
+   "companyId": "co-30",
+   "firstname": "zz-demo-Priya",
+   "lastname": "Okafor",
+   "email": "priya.okafor7@zz-demo-galeforce-digital.example.com",
+   "role": "Brand director"
+  },
+  {
+   "id": "ct-30-8",
+   "companyId": "co-30",
+   "firstname": "zz-demo-Femi",
+   "lastname": "Brandt",
+   "email": "femi.brandt8@zz-demo-galeforce-digital.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-31-1",
+   "companyId": "co-31",
+   "firstname": "zz-demo-Chloe",
+   "lastname": "Garza",
+   "email": "chloe.garza1@zz-demo-hollis-department-stores.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-31-2",
+   "companyId": "co-31",
+   "firstname": "zz-demo-Chloe",
+   "lastname": "Haddad",
+   "email": "chloe.haddad2@zz-demo-hollis-department-stores.example.com",
+   "role": "Marketing ops"
+  },
+  {
+   "id": "ct-31-3",
+   "companyId": "co-31",
+   "firstname": "zz-demo-Femi",
+   "lastname": "Lindqvist",
+   "email": "femi.lindqvist3@zz-demo-hollis-department-stores.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-31-4",
+   "companyId": "co-31",
+   "firstname": "zz-demo-Tara",
+   "lastname": "Abara",
+   "email": "tara.abara4@zz-demo-hollis-department-stores.example.com",
+   "role": "VP marketing"
+  },
+  {
+   "id": "ct-31-5",
+   "companyId": "co-31",
+   "firstname": "zz-demo-Tara",
+   "lastname": "Petrov",
+   "email": "tara.petrov5@zz-demo-hollis-department-stores.example.com",
+   "role": "Procurement lead"
+  },
+  {
+   "id": "ct-32-1",
+   "companyId": "co-32",
+   "firstname": "zz-demo-Tara",
+   "lastname": "Abara",
+   "email": "tara.abara1@zz-demo-juniper-records.example.com",
+   "role": "IT architect"
+  },
+  {
+   "id": "ct-32-2",
+   "companyId": "co-32",
+   "firstname": "zz-demo-Omar",
+   "lastname": "Moreau",
+   "email": "omar.moreau2@zz-demo-juniper-records.example.com",
+   "role": "Digital asset librarian"
+  },
+  {
+   "id": "ct-32-3",
+   "companyId": "co-32",
+   "firstname": "zz-demo-Omar",
+   "lastname": "Okafor",
+   "email": "omar.okafor3@zz-demo-juniper-records.example.com",
+   "role": "Content manager"
+  },
+  {
+   "id": "ct-32-4",
+   "companyId": "co-32",
+   "firstname": "zz-demo-Femi",
+   "lastname": "Eriksen",
+   "email": "femi.eriksen4@zz-demo-juniper-records.example.com",
+   "role": "Creative director"
+  },
+  {
+   "id": "ct-32-5",
+   "companyId": "co-32",
+   "firstname": "zz-demo-Sven",
+   "lastname": "Ito",
+   "email": "sven.ito5@zz-demo-juniper-records.example.com",
+   "role": "Brand director"
+  }
+ ],
+ "deals": [
+  {
+   "id": "dl-01",
+   "companyId": "co-01",
+   "name": "zz-demo-Northwind DAM platform",
+   "amount": 215000,
+   "stage": "closedlost",
+   "createdAt": "2026-08-14T00:00:00.000Z",
+   "closedAt": "2026-09-15T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-08-14T00:00:00.000Z"
+    },
+    {
+     "stage": "closedlost",
+     "at": "2026-09-15T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-02",
+   "companyId": "co-02",
+   "name": "zz-demo-Larkspur DAM platform",
+   "amount": 295000,
+   "stage": "appointmentscheduled",
+   "createdAt": "2026-09-03T00:00:00.000Z",
+   "closedAt": null,
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-09-03T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-03",
+   "companyId": "co-03",
+   "name": "zz-demo-Copperline DAM platform",
+   "amount": 310000,
+   "stage": "closedwon",
+   "createdAt": "2025-12-16T00:00:00.000Z",
+   "closedAt": "2026-09-15T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2025-12-16T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-01-27T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-03-18T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-05-27T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-07-13T00:00:00.000Z"
+    },
+    {
+     "stage": "closedwon",
+     "at": "2026-09-15T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-04",
+   "companyId": "co-04",
+   "name": "zz-demo-Bluefin DAM platform",
+   "amount": 80000,
+   "stage": "closedlost",
+   "createdAt": "2026-10-17T00:00:00.000Z",
+   "closedAt": "2026-11-18T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-10-17T00:00:00.000Z"
+    },
+    {
+     "stage": "closedlost",
+     "at": "2026-11-18T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-05",
+   "companyId": "co-05",
+   "name": "zz-demo-Harborview DAM platform",
+   "amount": 225000,
+   "stage": "decisionmakerboughtin",
+   "createdAt": "2026-04-07T00:00:00.000Z",
+   "closedAt": null,
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-04-07T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-05-13T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-07-16T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-08-30T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-06",
+   "companyId": "co-06",
+   "name": "zz-demo-Quillstone DAM platform",
+   "amount": 105000,
+   "stage": "qualifiedtobuy",
+   "createdAt": "2026-06-12T00:00:00.000Z",
+   "closedAt": null,
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-06-12T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-08-03T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-07",
+   "companyId": "co-07",
+   "name": "zz-demo-Redfern DAM platform",
+   "amount": 265000,
+   "stage": "closedwon",
+   "createdAt": "2026-03-23T00:00:00.000Z",
+   "closedAt": "2026-11-03T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-03-23T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-05-08T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-07-04T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-08-04T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-09-30T00:00:00.000Z"
+    },
+    {
+     "stage": "closedwon",
+     "at": "2026-11-03T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-08",
+   "companyId": "co-08",
+   "name": "zz-demo-Sablewood DAM platform",
+   "amount": 275000,
+   "stage": "appointmentscheduled",
+   "createdAt": "2026-08-10T00:00:00.000Z",
+   "closedAt": null,
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-08-10T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-09",
+   "companyId": "co-09",
+   "name": "zz-demo-Tidepool DAM platform",
+   "amount": 130000,
+   "stage": "closedwon",
+   "createdAt": "2026-02-12T00:00:00.000Z",
+   "closedAt": "2026-10-15T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-02-12T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-03-20T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-04-16T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-06-13T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-08-11T00:00:00.000Z"
+    },
+    {
+     "stage": "closedwon",
+     "at": "2026-10-15T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-10",
+   "companyId": "co-10",
+   "name": "zz-demo-Brightmoor DAM platform",
+   "amount": 160000,
+   "stage": "closedwon",
+   "createdAt": "2026-01-31T00:00:00.000Z",
+   "closedAt": "2026-09-17T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-01-31T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-03-15T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-04-19T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-06-27T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-07-29T00:00:00.000Z"
+    },
+    {
+     "stage": "closedwon",
+     "at": "2026-09-17T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-11",
+   "companyId": "co-11",
+   "name": "zz-demo-Ironclad DAM platform",
+   "amount": 50000,
+   "stage": "closedwon",
+   "createdAt": "2026-04-25T00:00:00.000Z",
+   "closedAt": "2026-11-20T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-04-25T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-05-23T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-08-01T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-09-21T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-10-19T00:00:00.000Z"
+    },
+    {
+     "stage": "closedwon",
+     "at": "2026-11-20T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-12",
+   "companyId": "co-12",
+   "name": "zz-demo-Meridian DAM platform",
+   "amount": 175000,
+   "stage": "decisionmakerboughtin",
+   "createdAt": "2026-04-26T00:00:00.000Z",
+   "closedAt": null,
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-04-26T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-05-24T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-06-21T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-07-20T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-13",
+   "companyId": "co-13",
+   "name": "zz-demo-Foxglove DAM platform",
+   "amount": 100000,
+   "stage": "closedwon",
+   "createdAt": "2026-04-23T00:00:00.000Z",
+   "closedAt": "2026-11-13T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-04-23T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-06-11T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-07-10T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-08-09T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-09-11T00:00:00.000Z"
+    },
+    {
+     "stage": "closedwon",
+     "at": "2026-11-13T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-14",
+   "companyId": "co-14",
+   "name": "zz-demo-Kestrel DAM platform",
+   "amount": 345000,
+   "stage": "appointmentscheduled",
+   "createdAt": "2026-06-30T00:00:00.000Z",
+   "closedAt": null,
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-06-30T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-15",
+   "companyId": "co-15",
+   "name": "zz-demo-Lumen DAM platform",
+   "amount": 55000,
+   "stage": "closedwon",
+   "createdAt": "2026-02-04T00:00:00.000Z",
+   "closedAt": "2026-09-05T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-02-04T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-03-26T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-04-20T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-05-26T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-07-08T00:00:00.000Z"
+    },
+    {
+     "stage": "closedwon",
+     "at": "2026-09-05T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-16",
+   "companyId": "co-16",
+   "name": "zz-demo-Oakhurst DAM platform",
+   "amount": 270000,
+   "stage": "closedwon",
+   "createdAt": "2026-03-27T00:00:00.000Z",
+   "closedAt": "2026-11-17T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-03-27T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-05-30T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-07-22T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-09-01T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-10-17T00:00:00.000Z"
+    },
+    {
+     "stage": "closedwon",
+     "at": "2026-11-17T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-17",
+   "companyId": "co-17",
+   "name": "zz-demo-Pinecrest DAM platform",
+   "amount": 395000,
+   "stage": "closedwon",
+   "createdAt": "2026-04-09T00:00:00.000Z",
+   "closedAt": "2026-11-15T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-04-09T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-05-15T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-06-24T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-07-27T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-09-28T00:00:00.000Z"
+    },
+    {
+     "stage": "closedwon",
+     "at": "2026-11-15T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-18",
+   "companyId": "co-18",
+   "name": "zz-demo-Riverstone DAM platform",
+   "amount": 230000,
+   "stage": "closedwon",
+   "createdAt": "2026-03-19T00:00:00.000Z",
+   "closedAt": "2026-10-19T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-03-19T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-04-27T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-05-24T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-07-18T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-08-23T00:00:00.000Z"
+    },
+    {
+     "stage": "closedwon",
+     "at": "2026-10-19T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-19",
+   "companyId": "co-19",
+   "name": "zz-demo-Saffron DAM platform",
+   "amount": 360000,
+   "stage": "closedwon",
+   "createdAt": "2026-04-15T00:00:00.000Z",
+   "closedAt": "2026-11-11T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-04-15T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-05-29T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-06-27T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-08-13T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-09-17T00:00:00.000Z"
+    },
+    {
+     "stage": "closedwon",
+     "at": "2026-11-11T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-20",
+   "companyId": "co-20",
+   "name": "zz-demo-Thistle DAM platform",
+   "amount": 140000,
+   "stage": "closedlost",
+   "createdAt": "2026-04-11T00:00:00.000Z",
+   "closedAt": "2026-10-29T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-04-11T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-05-06T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-06-02T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-07-25T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-09-07T00:00:00.000Z"
+    },
+    {
+     "stage": "closedlost",
+     "at": "2026-10-29T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-21",
+   "companyId": "co-21",
+   "name": "zz-demo-Upland DAM platform",
+   "amount": 45000,
+   "stage": "appointmentscheduled",
+   "createdAt": "2026-08-11T00:00:00.000Z",
+   "closedAt": null,
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-08-11T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-22",
+   "companyId": "co-22",
+   "name": "zz-demo-Vantage DAM platform",
+   "amount": 185000,
+   "stage": "closedwon",
+   "createdAt": "2026-03-11T00:00:00.000Z",
+   "closedAt": "2026-10-23T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-03-11T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-04-20T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-06-02T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-07-16T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-09-03T00:00:00.000Z"
+    },
+    {
+     "stage": "closedwon",
+     "at": "2026-10-23T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-23",
+   "companyId": "co-23",
+   "name": "zz-demo-Wildrose DAM platform",
+   "amount": 45000,
+   "stage": "contractsent",
+   "createdAt": "2026-01-04T00:00:00.000Z",
+   "closedAt": null,
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-01-04T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-02-26T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-05-05T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-07-07T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-08-30T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-24",
+   "companyId": "co-24",
+   "name": "zz-demo-Yarrow DAM platform",
+   "amount": 315000,
+   "stage": "closedlost",
+   "createdAt": "2026-02-20T00:00:00.000Z",
+   "closedAt": "2026-10-10T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-02-20T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-04-27T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-06-18T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-08-19T00:00:00.000Z"
+    },
+    {
+     "stage": "closedlost",
+     "at": "2026-10-10T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-25",
+   "companyId": "co-25",
+   "name": "zz-demo-Alderbank DAM platform",
+   "amount": 385000,
+   "stage": "closedlost",
+   "createdAt": "2026-02-14T00:00:00.000Z",
+   "closedAt": "2026-09-10T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-02-14T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-04-02T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-06-07T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-07-31T00:00:00.000Z"
+    },
+    {
+     "stage": "closedlost",
+     "at": "2026-09-10T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-26",
+   "companyId": "co-26",
+   "name": "zz-demo-Birchfield DAM platform",
+   "amount": 215000,
+   "stage": "closedlost",
+   "createdAt": "2025-12-05T00:00:00.000Z",
+   "closedAt": "2026-09-03T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2025-12-05T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-02-09T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-03-23T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-05-24T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-07-18T00:00:00.000Z"
+    },
+    {
+     "stage": "closedlost",
+     "at": "2026-09-03T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-27",
+   "companyId": "co-27",
+   "name": "zz-demo-Cobalt DAM platform",
+   "amount": 115000,
+   "stage": "closedlost",
+   "createdAt": "2026-04-13T00:00:00.000Z",
+   "closedAt": "2026-10-22T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-04-13T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-05-14T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-06-21T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-07-29T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-09-10T00:00:00.000Z"
+    },
+    {
+     "stage": "closedlost",
+     "at": "2026-10-22T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-28",
+   "companyId": "co-28",
+   "name": "zz-demo-Driftwood DAM platform",
+   "amount": 90000,
+   "stage": "closedlost",
+   "createdAt": "2026-06-28T00:00:00.000Z",
+   "closedAt": "2026-10-10T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-06-28T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-08-01T00:00:00.000Z"
+    },
+    {
+     "stage": "closedlost",
+     "at": "2026-10-10T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-29",
+   "companyId": "co-29",
+   "name": "zz-demo-Emberly DAM platform",
+   "amount": 95000,
+   "stage": "qualifiedtobuy",
+   "createdAt": "2026-06-19T00:00:00.000Z",
+   "closedAt": null,
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-06-19T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-08-21T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-30",
+   "companyId": "co-30",
+   "name": "zz-demo-Galeforce DAM platform",
+   "amount": 90000,
+   "stage": "decisionmakerboughtin",
+   "createdAt": "2026-06-01T00:00:00.000Z",
+   "closedAt": null,
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-06-01T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-06-30T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-08-30T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-09-24T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-31",
+   "companyId": "co-31",
+   "name": "zz-demo-Hollis DAM platform",
+   "amount": 75000,
+   "stage": "closedwon",
+   "createdAt": "2026-01-24T00:00:00.000Z",
+   "closedAt": "2026-10-13T00:00:00.000Z",
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-01-24T00:00:00.000Z"
+    },
+    {
+     "stage": "qualifiedtobuy",
+     "at": "2026-03-10T00:00:00.000Z"
+    },
+    {
+     "stage": "presentationscheduled",
+     "at": "2026-04-25T00:00:00.000Z"
+    },
+    {
+     "stage": "decisionmakerboughtin",
+     "at": "2026-05-31T00:00:00.000Z"
+    },
+    {
+     "stage": "contractsent",
+     "at": "2026-08-04T00:00:00.000Z"
+    },
+    {
+     "stage": "closedwon",
+     "at": "2026-10-13T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dl-32",
+   "companyId": "co-32",
+   "name": "zz-demo-Juniper DAM platform",
+   "amount": 310000,
+   "stage": "appointmentscheduled",
+   "createdAt": "2026-09-19T00:00:00.000Z",
+   "closedAt": null,
+   "stageHistory": [
+    {
+     "stage": "appointmentscheduled",
+     "at": "2026-09-19T00:00:00.000Z"
+    }
+   ]
+  }
+ ],
+ "touches": [
+  {
+   "id": "tc-0001",
+   "contactId": "ct-26-1",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2025-09-24T20:22:20.000Z"
+  },
+  {
+   "id": "tc-0002",
+   "contactId": "ct-23-2",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2025-11-04T21:36:16.000Z"
+  },
+  {
+   "id": "tc-0003",
+   "contactId": "ct-03-1",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2025-11-16T11:50:35.000Z"
+  },
+  {
+   "id": "tc-0004",
+   "contactId": "ct-23-1",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2025-11-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0005",
+   "contactId": "ct-03-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2025-11-17T04:00:00.000Z",
+   "sentAt": "2025-11-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0006",
+   "contactId": "ct-26-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2025-11-21T23:00:00.000Z",
+   "sentAt": "2025-11-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0007",
+   "contactId": "ct-26-3",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2025-11-26T02:11:37.000Z"
+  },
+  {
+   "id": "tc-0008",
+   "contactId": "ct-10-4",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2025-12-01T19:35:10.000Z"
+  },
+  {
+   "id": "tc-0009",
+   "contactId": "ct-26-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2025-12-03T04:00:00.000Z",
+   "sentAt": "2025-12-02T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0010",
+   "contactId": "ct-31-5",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2025-12-08T01:20:38.000Z"
+  },
+  {
+   "id": "tc-0011",
+   "contactId": "ct-26-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2025-12-12T18:00:00.000Z",
+   "sentAt": "2025-12-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0012",
+   "contactId": "ct-24-3",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2025-12-12T18:12:58.000Z"
+  },
+  {
+   "id": "tc-0013",
+   "contactId": "ct-10-1",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2025-12-13T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0014",
+   "contactId": "ct-23-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2025-12-15T16:00:00.000Z",
+   "sentAt": "2025-12-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0015",
+   "contactId": "ct-26-4",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2025-12-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0016",
+   "contactId": "ct-31-4",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2025-12-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0017",
+   "contactId": "ct-03-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2025-12-24T23:00:00.000Z",
+   "sentAt": "2025-12-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0018",
+   "contactId": "ct-26-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2025-12-28T00:00:05.000Z",
+   "sentAt": "2025-12-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0019",
+   "contactId": "ct-26-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2025-12-29T06:00:00.000Z",
+   "sentAt": "2025-12-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0020",
+   "contactId": "ct-10-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-01-02T00:00:00.000Z",
+   "sentAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0021",
+   "contactId": "ct-03-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-01-05T01:00:00.000Z",
+   "sentAt": "2026-01-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0022",
+   "contactId": "ct-23-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-01-07T00:00:05.000Z",
+   "sentAt": "2026-01-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0023",
+   "contactId": "ct-09-5",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-01-07T02:34:40.000Z"
+  },
+  {
+   "id": "tc-0024",
+   "contactId": "ct-31-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-01-07T18:00:00.000Z",
+   "sentAt": "2026-01-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0025",
+   "contactId": "ct-23-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-01-07T23:00:00.000Z",
+   "sentAt": "2026-01-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0026",
+   "contactId": "ct-15-1",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-01-09T08:26:07.000Z"
+  },
+  {
+   "id": "tc-0027",
+   "contactId": "ct-10-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-01-11T11:00:00.000Z",
+   "sentAt": "2026-01-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0028",
+   "contactId": "ct-25-2",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-01-15T10:02:32.000Z"
+  },
+  {
+   "id": "tc-0029",
+   "contactId": "ct-15-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-01-15T15:00:00.000Z",
+   "sentAt": "2026-01-14T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0030",
+   "contactId": "ct-03-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-01-17T00:00:02.000Z",
+   "sentAt": "2026-01-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0031",
+   "contactId": "ct-18-5",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-01-17T03:19:58.000Z"
+  },
+  {
+   "id": "tc-0032",
+   "contactId": "ct-03-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-01-17T21:00:00.000Z",
+   "sentAt": "2026-01-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0033",
+   "contactId": "ct-23-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-01-20T02:00:00.000Z",
+   "sentAt": "2026-01-19T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0034",
+   "contactId": "ct-24-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-01-21T17:00:00.000Z",
+   "sentAt": "2026-01-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0035",
+   "contactId": "ct-25-6",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-01-22T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0036",
+   "contactId": "ct-03-2",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-01-23T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0037",
+   "contactId": "ct-10-3",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-01-23T04:02:56.000Z"
+  },
+  {
+   "id": "tc-0038",
+   "contactId": "ct-15-3",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-01-23T12:55:35.000Z"
+  },
+  {
+   "id": "tc-0039",
+   "contactId": "ct-15-3",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-01-23T12:55:35.000Z"
+  },
+  {
+   "id": "tc-0040",
+   "contactId": "ct-07-2",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-01-27T12:46:22.000Z"
+  },
+  {
+   "id": "tc-0041",
+   "contactId": "ct-23-2",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-01-31T00:00:00.000Z",
+   "botFlag": true
+  },
+  {
+   "id": "tc-0042",
+   "contactId": "ct-19-2",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-01-31T10:54:43.000Z"
+  },
+  {
+   "id": "tc-0043",
+   "contactId": "ct-31-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-01T11:00:00.000Z",
+   "sentAt": "2026-02-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0044",
+   "contactId": "ct-23-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-02T00:00:06.000Z",
+   "sentAt": "2026-02-02T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0045",
+   "contactId": "ct-23-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-03T19:00:00.000Z",
+   "sentAt": "2026-02-02T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0046",
+   "contactId": "ct-26-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-02-04T13:03:48.000Z"
+  },
+  {
+   "id": "tc-0047",
+   "contactId": "ct-24-3",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-02-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0048",
+   "contactId": "ct-15-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-05T16:00:00.000Z",
+   "sentAt": "2026-02-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0049",
+   "contactId": "ct-25-2",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-02-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0050",
+   "contactId": "ct-26-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-06T05:00:00.000Z",
+   "sentAt": "2026-02-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0051",
+   "contactId": "ct-25-6",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-02-08T16:20:15.000Z"
+  },
+  {
+   "id": "tc-0052",
+   "contactId": "ct-25-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-10T08:00:00.000Z",
+   "sentAt": "2026-02-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0053",
+   "contactId": "ct-10-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-10T11:00:00.000Z",
+   "sentAt": "2026-02-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0054",
+   "contactId": "ct-07-1",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-02-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0055",
+   "contactId": "ct-17-6",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-02-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0056",
+   "contactId": "ct-24-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-02-11T19:52:22.000Z"
+  },
+  {
+   "id": "tc-0057",
+   "contactId": "ct-22-6",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-02-12T16:43:11.000Z"
+  },
+  {
+   "id": "tc-0058",
+   "contactId": "ct-31-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-15T00:00:02.000Z",
+   "sentAt": "2026-02-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0059",
+   "contactId": "ct-23-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-15T00:00:06.000Z",
+   "sentAt": "2026-02-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0060",
+   "contactId": "ct-26-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-15T09:00:00.000Z",
+   "sentAt": "2026-02-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0061",
+   "contactId": "ct-23-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-15T14:00:00.000Z",
+   "sentAt": "2026-02-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0062",
+   "contactId": "ct-23-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-02-15T14:41:43.000Z"
+  },
+  {
+   "id": "tc-0063",
+   "contactId": "ct-31-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-16T10:00:00.000Z",
+   "sentAt": "2026-02-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0064",
+   "contactId": "ct-03-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-17T00:00:04.000Z",
+   "sentAt": "2026-02-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0065",
+   "contactId": "ct-18-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-17T03:00:00.000Z",
+   "sentAt": "2026-02-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0066",
+   "contactId": "ct-03-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-18T16:00:00.000Z",
+   "sentAt": "2026-02-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0067",
+   "contactId": "ct-25-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-19T02:00:00.000Z",
+   "sentAt": "2026-02-19T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0068",
+   "contactId": "ct-05-4",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-02-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0069",
+   "contactId": "ct-09-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-21T05:00:00.000Z",
+   "sentAt": "2026-02-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0070",
+   "contactId": "ct-15-6",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-02-22T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0071",
+   "contactId": "ct-20-3",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-02-22T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0072",
+   "contactId": "ct-23-2",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-02-22T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0073",
+   "contactId": "ct-07-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-22T02:00:00.000Z",
+   "sentAt": "2026-02-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0074",
+   "contactId": "ct-03-3",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-02-23T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0075",
+   "contactId": "ct-11-6",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-02-23T14:48:25.000Z"
+  },
+  {
+   "id": "tc-0076",
+   "contactId": "ct-22-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-24T00:00:06.000Z",
+   "sentAt": "2026-02-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0077",
+   "contactId": "ct-16-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-25T00:00:04.000Z",
+   "sentAt": "2026-02-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0078",
+   "contactId": "ct-26-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-25T00:00:06.000Z",
+   "sentAt": "2026-02-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0079",
+   "contactId": "ct-16-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-25T18:00:00.000Z",
+   "sentAt": "2026-02-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0080",
+   "contactId": "ct-22-2",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-02-25T18:05:29.000Z"
+  },
+  {
+   "id": "tc-0081",
+   "contactId": "ct-22-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-26T00:00:00.000Z",
+   "sentAt": "2026-02-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0082",
+   "contactId": "ct-26-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-26T18:00:00.000Z",
+   "sentAt": "2026-02-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0083",
+   "contactId": "ct-09-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-28T00:00:00.000Z",
+   "autoReply": true
+  },
+  {
+   "id": "tc-0084",
+   "contactId": "ct-23-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-02-28T00:00:08.000Z",
+   "sentAt": "2026-02-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0085",
+   "contactId": "ct-17-1",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-02-28T21:56:15.000Z"
+  },
+  {
+   "id": "tc-0086",
+   "contactId": "ct-18-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-01T03:00:00.000Z",
+   "sentAt": "2026-02-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0087",
+   "contactId": "ct-23-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-01T03:00:00.000Z",
+   "sentAt": "2026-02-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0088",
+   "contactId": "ct-31-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-01T18:00:00.000Z",
+   "sentAt": "2026-02-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0089",
+   "contactId": "ct-27-3",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-03-02T04:55:29.000Z"
+  },
+  {
+   "id": "tc-0090",
+   "contactId": "ct-27-3",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-03-02T04:55:29.000Z"
+  },
+  {
+   "id": "tc-0091",
+   "contactId": "ct-24-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-03T03:00:00.000Z",
+   "sentAt": "2026-03-03T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0092",
+   "contactId": "ct-09-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-04T00:00:06.000Z",
+   "sentAt": "2026-03-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0093",
+   "contactId": "ct-25-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-05T06:00:00.000Z",
+   "sentAt": "2026-03-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0094",
+   "contactId": "ct-07-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-05T07:00:00.000Z",
+   "sentAt": "2026-03-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0095",
+   "contactId": "ct-09-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-05T08:00:00.000Z",
+   "sentAt": "2026-03-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0096",
+   "contactId": "ct-16-1",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-03-05T21:23:04.000Z"
+  },
+  {
+   "id": "tc-0097",
+   "contactId": "ct-19-2",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-03-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0098",
+   "contactId": "ct-10-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-03-06T03:01:48.000Z"
+  },
+  {
+   "id": "tc-0099",
+   "contactId": "ct-03-6",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-03-06T09:36:53.000Z"
+  },
+  {
+   "id": "tc-0100",
+   "contactId": "ct-03-6",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-03-06T09:36:53.000Z"
+  },
+  {
+   "id": "tc-0101",
+   "contactId": "ct-09-4",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-03-07T14:13:24.000Z"
+  },
+  {
+   "id": "tc-0102",
+   "contactId": "ct-10-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-07T17:00:00.000Z",
+   "sentAt": "2026-03-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0103",
+   "contactId": "ct-31-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-03-07T19:29:18.000Z"
+  },
+  {
+   "id": "tc-0104",
+   "contactId": "ct-24-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-10T00:00:00.000Z",
+   "autoReply": true
+  },
+  {
+   "id": "tc-0105",
+   "contactId": "ct-20-1",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-03-10T15:44:25.000Z"
+  },
+  {
+   "id": "tc-0106",
+   "contactId": "ct-20-1",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-03-10T15:44:25.000Z"
+  },
+  {
+   "id": "tc-0107",
+   "contactId": "ct-17-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-11T15:00:00.000Z",
+   "sentAt": "2026-03-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0108",
+   "contactId": "ct-23-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-11T22:00:00.000Z",
+   "sentAt": "2026-03-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0109",
+   "contactId": "ct-22-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-12T04:00:00.000Z",
+   "sentAt": "2026-03-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0110",
+   "contactId": "ct-26-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-03-13T12:31:45.000Z"
+  },
+  {
+   "id": "tc-0111",
+   "contactId": "ct-03-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-13T13:00:00.000Z",
+   "sentAt": "2026-03-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0112",
+   "contactId": "ct-05-6",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-03-13T20:43:40.000Z"
+  },
+  {
+   "id": "tc-0113",
+   "contactId": "ct-25-5",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-03-14T00:00:00.000Z",
+   "botFlag": true
+  },
+  {
+   "id": "tc-0114",
+   "contactId": "ct-07-5",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-03-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0115",
+   "contactId": "ct-31-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-15T00:00:07.000Z",
+   "sentAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0116",
+   "contactId": "ct-27-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-15T05:00:00.000Z",
+   "sentAt": "2026-03-14T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0117",
+   "contactId": "ct-25-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-16T00:00:05.000Z",
+   "sentAt": "2026-03-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0118",
+   "contactId": "ct-19-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-16T04:00:00.000Z",
+   "sentAt": "2026-03-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0119",
+   "contactId": "ct-25-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-16T06:00:00.000Z",
+   "sentAt": "2026-03-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0120",
+   "contactId": "ct-31-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-16T10:00:00.000Z",
+   "sentAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0121",
+   "contactId": "ct-13-3",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-03-16T22:38:36.000Z"
+  },
+  {
+   "id": "tc-0122",
+   "contactId": "ct-26-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-17T23:00:00.000Z",
+   "sentAt": "2026-03-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0123",
+   "contactId": "ct-16-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-19T15:00:00.000Z",
+   "sentAt": "2026-03-19T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0124",
+   "contactId": "ct-12-2",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-03-19T21:10:17.000Z"
+  },
+  {
+   "id": "tc-0125",
+   "contactId": "ct-10-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-20T11:00:00.000Z",
+   "sentAt": "2026-03-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0126",
+   "contactId": "ct-07-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-21T00:00:00.000Z",
+   "sentAt": "2026-03-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0127",
+   "contactId": "ct-18-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-23T11:00:00.000Z",
+   "sentAt": "2026-03-22T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0128",
+   "contactId": "ct-16-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-03-24T03:21:23.000Z"
+  },
+  {
+   "id": "tc-0129",
+   "contactId": "ct-23-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-24T07:00:00.000Z",
+   "sentAt": "2026-03-23T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0130",
+   "contactId": "ct-13-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-25T20:00:00.000Z",
+   "sentAt": "2026-03-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0131",
+   "contactId": "ct-26-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-26T07:00:00.000Z",
+   "sentAt": "2026-03-26T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0132",
+   "contactId": "ct-19-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-26T15:00:00.000Z",
+   "sentAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0133",
+   "contactId": "ct-09-7",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-03-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0134",
+   "contactId": "ct-03-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-27T00:00:02.000Z",
+   "sentAt": "2026-03-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0135",
+   "contactId": "ct-20-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-27T05:00:00.000Z",
+   "sentAt": "2026-03-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0136",
+   "contactId": "ct-12-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-27T06:00:00.000Z",
+   "sentAt": "2026-03-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0137",
+   "contactId": "ct-31-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-27T14:00:00.000Z",
+   "sentAt": "2026-03-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0138",
+   "contactId": "ct-03-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-28T02:00:00.000Z",
+   "sentAt": "2026-03-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0139",
+   "contactId": "ct-09-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-29T00:00:05.000Z",
+   "sentAt": "2026-03-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0140",
+   "contactId": "ct-25-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-03-29T10:49:41.000Z"
+  },
+  {
+   "id": "tc-0141",
+   "contactId": "ct-20-6",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-03-30T16:46:22.000Z"
+  },
+  {
+   "id": "tc-0142",
+   "contactId": "ct-09-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-30T18:00:00.000Z",
+   "sentAt": "2026-03-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0143",
+   "contactId": "ct-15-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-03-31T03:00:00.000Z",
+   "sentAt": "2026-03-30T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0144",
+   "contactId": "ct-27-1",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-03-31T05:18:34.000Z"
+  },
+  {
+   "id": "tc-0145",
+   "contactId": "ct-05-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-01T00:00:00.000Z",
+   "sentAt": "2026-03-31T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0146",
+   "contactId": "ct-10-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-01T00:00:04.000Z",
+   "sentAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0147",
+   "contactId": "ct-17-1",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-04-01T04:59:54.000Z"
+  },
+  {
+   "id": "tc-0148",
+   "contactId": "ct-10-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-01T17:00:00.000Z",
+   "sentAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0149",
+   "contactId": "ct-19-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-04-02T20:37:41.000Z"
+  },
+  {
+   "id": "tc-0150",
+   "contactId": "ct-22-7",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-04-03T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0151",
+   "contactId": "ct-07-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-03T00:00:05.000Z",
+   "sentAt": "2026-04-03T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0152",
+   "contactId": "ct-09-3",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-04-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0153",
+   "contactId": "ct-07-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-05T00:00:00.000Z",
+   "sentAt": "2026-04-03T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0154",
+   "contactId": "ct-07-5",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-04-05T00:00:00.000Z",
+   "botFlag": true
+  },
+  {
+   "id": "tc-0155",
+   "contactId": "ct-31-4",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-04-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0156",
+   "contactId": "ct-03-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-06T09:00:00.000Z",
+   "sentAt": "2026-04-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0157",
+   "contactId": "ct-11-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-06T18:00:00.000Z",
+   "sentAt": "2026-04-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0158",
+   "contactId": "ct-18-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-07T20:00:00.000Z",
+   "sentAt": "2026-04-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0159",
+   "contactId": "ct-27-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-08T00:00:02.000Z",
+   "sentAt": "2026-04-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0160",
+   "contactId": "ct-20-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-08T01:00:00.000Z",
+   "sentAt": "2026-04-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0161",
+   "contactId": "ct-27-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-08T08:00:00.000Z",
+   "sentAt": "2026-04-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0162",
+   "contactId": "ct-17-6",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-04-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0163",
+   "contactId": "ct-24-5",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-04-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0164",
+   "contactId": "ct-31-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-11T10:00:00.000Z",
+   "sentAt": "2026-04-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0165",
+   "contactId": "ct-16-2",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-04-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0166",
+   "contactId": "ct-31-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-04-12T00:31:17.000Z"
+  },
+  {
+   "id": "tc-0167",
+   "contactId": "ct-05-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-12T01:00:00.000Z",
+   "sentAt": "2026-04-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0168",
+   "contactId": "ct-10-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-12T03:00:00.000Z",
+   "sentAt": "2026-04-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0169",
+   "contactId": "ct-07-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-12T06:00:00.000Z",
+   "sentAt": "2026-04-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0170",
+   "contactId": "ct-12-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-12T20:00:00.000Z",
+   "sentAt": "2026-04-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0171",
+   "contactId": "ct-09-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-13T00:00:07.000Z",
+   "sentAt": "2026-04-13T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0172",
+   "contactId": "ct-09-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-14T00:00:00.000Z",
+   "sentAt": "2026-04-13T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0173",
+   "contactId": "ct-24-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-04-14T08:03:59.000Z"
+  },
+  {
+   "id": "tc-0174",
+   "contactId": "ct-24-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-04-14T08:03:59.000Z"
+  },
+  {
+   "id": "tc-0175",
+   "contactId": "ct-10-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-04-14T18:10:12.000Z"
+  },
+  {
+   "id": "tc-0176",
+   "contactId": "ct-24-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-14T22:00:00.000Z",
+   "sentAt": "2026-04-14T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0177",
+   "contactId": "ct-15-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-04-15T02:54:20.000Z"
+  },
+  {
+   "id": "tc-0178",
+   "contactId": "ct-05-4",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-04-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0179",
+   "contactId": "ct-23-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-16T06:00:00.000Z",
+   "sentAt": "2026-04-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0180",
+   "contactId": "ct-18-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-16T18:00:00.000Z",
+   "sentAt": "2026-04-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0181",
+   "contactId": "ct-13-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-17T16:00:00.000Z",
+   "sentAt": "2026-04-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0182",
+   "contactId": "ct-05-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-04-18T00:00:00.000Z",
+   "botFlag": true
+  },
+  {
+   "id": "tc-0183",
+   "contactId": "ct-18-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-04-19T11:31:44.000Z"
+  },
+  {
+   "id": "tc-0184",
+   "contactId": "ct-12-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-21T00:00:06.000Z",
+   "sentAt": "2026-04-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0185",
+   "contactId": "ct-06-5",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-04-21T10:52:55.000Z"
+  },
+  {
+   "id": "tc-0186",
+   "contactId": "ct-12-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-21T20:00:00.000Z",
+   "sentAt": "2026-04-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0187",
+   "contactId": "ct-11-3",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-04-21T20:02:40.000Z"
+  },
+  {
+   "id": "tc-0188",
+   "contactId": "ct-20-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-21T22:00:00.000Z",
+   "sentAt": "2026-04-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0189",
+   "contactId": "ct-22-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-24T13:00:00.000Z",
+   "sentAt": "2026-04-23T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0190",
+   "contactId": "ct-20-1",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-04-26T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0191",
+   "contactId": "ct-09-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-26T03:00:00.000Z",
+   "sentAt": "2026-04-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0192",
+   "contactId": "ct-31-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-26T18:00:00.000Z",
+   "sentAt": "2026-04-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0193",
+   "contactId": "ct-07-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-27T00:00:00.000Z",
+   "autoReply": true
+  },
+  {
+   "id": "tc-0194",
+   "contactId": "ct-24-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-27T00:00:00.000Z",
+   "sentAt": "2026-04-26T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0195",
+   "contactId": "ct-23-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-27T00:00:05.000Z",
+   "sentAt": "2026-04-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0196",
+   "contactId": "ct-25-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-27T00:00:07.000Z",
+   "sentAt": "2026-04-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0197",
+   "contactId": "ct-03-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-27T14:00:00.000Z",
+   "sentAt": "2026-04-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0198",
+   "contactId": "ct-29-2",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-04-27T17:04:47.000Z"
+  },
+  {
+   "id": "tc-0199",
+   "contactId": "ct-07-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-27T19:00:00.000Z",
+   "sentAt": "2026-04-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0200",
+   "contactId": "ct-25-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-27T23:00:00.000Z",
+   "sentAt": "2026-04-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0201",
+   "contactId": "ct-23-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-28T01:00:00.000Z",
+   "sentAt": "2026-04-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0202",
+   "contactId": "ct-27-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-04-29T20:00:00.000Z",
+   "sentAt": "2026-04-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0203",
+   "contactId": "ct-30-7",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-05-01T03:29:22.000Z"
+  },
+  {
+   "id": "tc-0204",
+   "contactId": "ct-17-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-05-02T00:00:00.000Z",
+   "botFlag": true
+  },
+  {
+   "id": "tc-0205",
+   "contactId": "ct-05-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-02T21:00:00.000Z",
+   "sentAt": "2026-05-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0206",
+   "contactId": "ct-17-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-03T00:00:00.000Z",
+   "autoReply": true
+  },
+  {
+   "id": "tc-0207",
+   "contactId": "ct-20-5",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-03T03:11:13.000Z"
+  },
+  {
+   "id": "tc-0208",
+   "contactId": "ct-05-4",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-03T20:11:58.000Z"
+  },
+  {
+   "id": "tc-0209",
+   "contactId": "ct-11-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-04T05:00:00.000Z",
+   "sentAt": "2026-05-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0210",
+   "contactId": "ct-17-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-04T17:00:00.000Z",
+   "sentAt": "2026-05-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0211",
+   "contactId": "ct-12-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-04T21:00:00.000Z",
+   "sentAt": "2026-05-03T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0212",
+   "contactId": "ct-27-4",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-05T04:06:24.000Z"
+  },
+  {
+   "id": "tc-0213",
+   "contactId": "ct-24-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-06T00:00:05.000Z",
+   "sentAt": "2026-05-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0214",
+   "contactId": "ct-24-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-06T02:00:00.000Z",
+   "sentAt": "2026-05-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0215",
+   "contactId": "ct-18-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-06T19:00:00.000Z",
+   "sentAt": "2026-05-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0216",
+   "contactId": "ct-26-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-06T22:00:00.000Z",
+   "sentAt": "2026-05-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0217",
+   "contactId": "ct-16-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-07T10:00:00.000Z",
+   "sentAt": "2026-05-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0218",
+   "contactId": "ct-22-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-09T00:00:00.000Z",
+   "sentAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0219",
+   "contactId": "ct-10-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-09T00:00:07.000Z",
+   "sentAt": "2026-05-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0220",
+   "contactId": "ct-10-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-09T07:00:00.000Z",
+   "sentAt": "2026-05-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0221",
+   "contactId": "ct-30-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-05-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0222",
+   "contactId": "ct-28-3",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-05-10T08:47:31.000Z"
+  },
+  {
+   "id": "tc-0223",
+   "contactId": "ct-23-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-10T17:00:00.000Z",
+   "sentAt": "2026-05-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0224",
+   "contactId": "ct-03-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-11T22:00:00.000Z",
+   "sentAt": "2026-05-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0225",
+   "contactId": "ct-19-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-12T06:00:00.000Z",
+   "sentAt": "2026-05-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0226",
+   "contactId": "ct-18-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-12T10:16:41.000Z"
+  },
+  {
+   "id": "tc-0227",
+   "contactId": "ct-18-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-12T10:16:41.000Z"
+  },
+  {
+   "id": "tc-0228",
+   "contactId": "ct-07-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-12T12:00:00.000Z",
+   "sentAt": "2026-05-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0229",
+   "contactId": "ct-13-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-12T16:00:00.000Z",
+   "sentAt": "2026-05-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0230",
+   "contactId": "ct-17-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-12T16:57:45.000Z"
+  },
+  {
+   "id": "tc-0231",
+   "contactId": "ct-30-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-13T15:00:00.000Z",
+   "sentAt": "2026-05-13T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0232",
+   "contactId": "ct-27-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-15T05:00:00.000Z",
+   "sentAt": "2026-05-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0233",
+   "contactId": "ct-17-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-15T23:00:00.000Z",
+   "sentAt": "2026-05-14T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0234",
+   "contactId": "ct-24-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-16T08:00:00.000Z",
+   "sentAt": "2026-05-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0235",
+   "contactId": "ct-12-5",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-16T15:40:56.000Z"
+  },
+  {
+   "id": "tc-0236",
+   "contactId": "ct-10-2",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-05-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0237",
+   "contactId": "ct-22-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-18T00:00:02.000Z",
+   "sentAt": "2026-05-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0238",
+   "contactId": "ct-22-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-18T03:00:00.000Z",
+   "sentAt": "2026-05-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0239",
+   "contactId": "ct-11-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-18T12:00:00.000Z",
+   "sentAt": "2026-05-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0240",
+   "contactId": "ct-03-6",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-18T16:05:46.000Z"
+  },
+  {
+   "id": "tc-0241",
+   "contactId": "ct-23-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-05-19T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0242",
+   "contactId": "ct-22-3",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-05-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0243",
+   "contactId": "ct-23-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-20T01:00:00.000Z",
+   "sentAt": "2026-05-19T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0244",
+   "contactId": "ct-26-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-20T07:56:43.000Z"
+  },
+  {
+   "id": "tc-0245",
+   "contactId": "ct-10-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-20T13:00:00.000Z",
+   "sentAt": "2026-05-19T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0246",
+   "contactId": "ct-15-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-20T17:35:46.000Z"
+  },
+  {
+   "id": "tc-0247",
+   "contactId": "ct-15-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-20T17:35:46.000Z"
+  },
+  {
+   "id": "tc-0248",
+   "contactId": "ct-10-1",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-05-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0249",
+   "contactId": "ct-09-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-21T14:00:00.000Z",
+   "sentAt": "2026-05-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0250",
+   "contactId": "ct-31-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-21T16:59:10.000Z"
+  },
+  {
+   "id": "tc-0251",
+   "contactId": "ct-11-3",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-05-22T00:00:00.000Z",
+   "botFlag": true
+  },
+  {
+   "id": "tc-0252",
+   "contactId": "ct-26-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-22T05:00:00.000Z",
+   "sentAt": "2026-05-22T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0253",
+   "contactId": "ct-14-2",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-05-22T12:12:22.000Z"
+  },
+  {
+   "id": "tc-0254",
+   "contactId": "ct-20-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-22T17:55:29.000Z"
+  },
+  {
+   "id": "tc-0255",
+   "contactId": "ct-31-3",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-05-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0256",
+   "contactId": "ct-15-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-24T00:00:06.000Z",
+   "sentAt": "2026-05-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0257",
+   "contactId": "ct-31-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-24T04:00:00.000Z",
+   "sentAt": "2026-05-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0258",
+   "contactId": "ct-15-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-24T16:00:00.000Z",
+   "sentAt": "2026-05-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0259",
+   "contactId": "ct-19-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-05-24T16:06:54.000Z"
+  },
+  {
+   "id": "tc-0260",
+   "contactId": "ct-12-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-24T21:00:00.000Z",
+   "sentAt": "2026-05-23T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0261",
+   "contactId": "ct-07-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-25T17:00:00.000Z",
+   "sentAt": "2026-05-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0262",
+   "contactId": "ct-05-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-27T00:00:00.000Z",
+   "sentAt": "2026-05-26T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0263",
+   "contactId": "ct-13-3",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-05-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0264",
+   "contactId": "ct-13-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-27T00:00:06.000Z",
+   "sentAt": "2026-05-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0265",
+   "contactId": "ct-13-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-27T13:00:00.000Z",
+   "sentAt": "2026-05-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0266",
+   "contactId": "ct-06-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-28T16:00:00.000Z",
+   "sentAt": "2026-05-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0267",
+   "contactId": "ct-24-4",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-05-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0268",
+   "contactId": "ct-28-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-29T08:00:00.000Z",
+   "sentAt": "2026-05-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0269",
+   "contactId": "ct-17-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-29T18:00:00.000Z",
+   "sentAt": "2026-05-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0270",
+   "contactId": "ct-23-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-29T20:00:00.000Z",
+   "sentAt": "2026-05-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0271",
+   "contactId": "ct-09-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-30T15:00:00.000Z",
+   "sentAt": "2026-05-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0272",
+   "contactId": "ct-14-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-05-31T06:00:00.000Z",
+   "sentAt": "2026-05-31T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0273",
+   "contactId": "ct-09-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-06-01T14:35:17.000Z"
+  },
+  {
+   "id": "tc-0274",
+   "contactId": "ct-11-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-02T00:00:00.000Z",
+   "autoReply": true
+  },
+  {
+   "id": "tc-0275",
+   "contactId": "ct-13-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-06-02T04:37:10.000Z"
+  },
+  {
+   "id": "tc-0276",
+   "contactId": "ct-20-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-02T12:00:00.000Z",
+   "sentAt": "2026-06-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0277",
+   "contactId": "ct-29-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-04T12:00:00.000Z",
+   "sentAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0278",
+   "contactId": "ct-25-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-06-04T20:48:46.000Z"
+  },
+  {
+   "id": "tc-0279",
+   "contactId": "ct-20-5",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-06-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0280",
+   "contactId": "ct-25-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-05T18:00:00.000Z",
+   "sentAt": "2026-06-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0281",
+   "contactId": "ct-12-2",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-06-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0282",
+   "contactId": "ct-27-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-06-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0283",
+   "contactId": "ct-26-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-06T19:00:00.000Z",
+   "sentAt": "2026-06-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0284",
+   "contactId": "ct-30-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-07T15:00:00.000Z",
+   "sentAt": "2026-06-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0285",
+   "contactId": "ct-10-2",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-06-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0286",
+   "contactId": "ct-27-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-08T00:00:03.000Z",
+   "sentAt": "2026-06-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0287",
+   "contactId": "ct-19-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-08T01:00:00.000Z",
+   "sentAt": "2026-06-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0288",
+   "contactId": "ct-17-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-08T18:00:00.000Z",
+   "sentAt": "2026-06-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0289",
+   "contactId": "ct-31-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-08T23:00:00.000Z",
+   "sentAt": "2026-06-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0290",
+   "contactId": "ct-15-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-09T00:00:08.000Z",
+   "sentAt": "2026-06-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0291",
+   "contactId": "ct-09-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-09T12:00:00.000Z",
+   "sentAt": "2026-06-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0292",
+   "contactId": "ct-12-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-09T23:00:00.000Z",
+   "sentAt": "2026-06-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0293",
+   "contactId": "ct-27-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-09T23:00:00.000Z",
+   "sentAt": "2026-06-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0294",
+   "contactId": "ct-14-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-06-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0295",
+   "contactId": "ct-15-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-10T13:00:00.000Z",
+   "sentAt": "2026-06-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0296",
+   "contactId": "ct-14-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-11T03:00:00.000Z",
+   "sentAt": "2026-06-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0297",
+   "contactId": "ct-12-4",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-06-11T06:54:59.000Z"
+  },
+  {
+   "id": "tc-0298",
+   "contactId": "ct-28-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-13T02:00:00.000Z",
+   "sentAt": "2026-06-13T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0299",
+   "contactId": "ct-13-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-13T16:00:00.000Z",
+   "sentAt": "2026-06-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0300",
+   "contactId": "ct-27-4",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-06-13T16:23:19.000Z"
+  },
+  {
+   "id": "tc-0301",
+   "contactId": "ct-27-1",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-06-14T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0302",
+   "contactId": "ct-10-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-14T10:00:00.000Z",
+   "sentAt": "2026-06-13T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0303",
+   "contactId": "ct-19-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-06-14T18:03:43.000Z"
+  },
+  {
+   "id": "tc-0304",
+   "contactId": "ct-16-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-15T18:00:00.000Z",
+   "sentAt": "2026-06-14T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0305",
+   "contactId": "ct-29-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-16T04:00:00.000Z",
+   "sentAt": "2026-06-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0306",
+   "contactId": "ct-17-4",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-06-18T09:41:17.000Z"
+  },
+  {
+   "id": "tc-0307",
+   "contactId": "ct-30-5",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-06-19T02:27:36.000Z"
+  },
+  {
+   "id": "tc-0308",
+   "contactId": "ct-17-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-19T21:00:00.000Z",
+   "sentAt": "2026-06-19T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0309",
+   "contactId": "ct-31-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-20T01:00:00.000Z",
+   "sentAt": "2026-06-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0310",
+   "contactId": "ct-25-5",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-06-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0311",
+   "contactId": "ct-06-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-21T05:00:00.000Z",
+   "sentAt": "2026-06-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0312",
+   "contactId": "ct-26-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-21T10:00:00.000Z",
+   "sentAt": "2026-06-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0313",
+   "contactId": "ct-10-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-06-21T11:51:57.000Z"
+  },
+  {
+   "id": "tc-0314",
+   "contactId": "ct-14-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-22T11:00:00.000Z",
+   "sentAt": "2026-06-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0315",
+   "contactId": "ct-01-2",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-06-23T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0316",
+   "contactId": "ct-08-7",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-06-23T05:19:27.000Z"
+  },
+  {
+   "id": "tc-0317",
+   "contactId": "ct-07-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-24T00:00:07.000Z",
+   "sentAt": "2026-06-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0318",
+   "contactId": "ct-28-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-24T15:00:00.000Z",
+   "sentAt": "2026-06-23T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0319",
+   "contactId": "ct-07-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-25T19:00:00.000Z",
+   "sentAt": "2026-06-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0320",
+   "contactId": "ct-09-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-25T20:00:00.000Z",
+   "sentAt": "2026-06-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0321",
+   "contactId": "ct-28-1",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-06-25T21:22:02.000Z"
+  },
+  {
+   "id": "tc-0322",
+   "contactId": "ct-15-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-26T00:00:00.000Z",
+   "sentAt": "2026-06-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0323",
+   "contactId": "ct-13-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-26T13:00:00.000Z",
+   "sentAt": "2026-06-26T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0324",
+   "contactId": "ct-30-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-26T18:00:00.000Z",
+   "sentAt": "2026-06-26T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0325",
+   "contactId": "ct-16-3",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-06-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0326",
+   "contactId": "ct-17-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-29T00:00:04.000Z",
+   "sentAt": "2026-06-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0327",
+   "contactId": "ct-16-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-29T00:00:08.000Z",
+   "sentAt": "2026-06-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0328",
+   "contactId": "ct-17-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-29T07:00:00.000Z",
+   "sentAt": "2026-06-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0329",
+   "contactId": "ct-01-2",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-06-29T23:06:06.000Z"
+  },
+  {
+   "id": "tc-0330",
+   "contactId": "ct-25-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-30T01:00:00.000Z",
+   "sentAt": "2026-06-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0331",
+   "contactId": "ct-16-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-06-30T03:00:00.000Z",
+   "sentAt": "2026-06-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0332",
+   "contactId": "ct-05-2",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-07-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0333",
+   "contactId": "ct-28-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-02T09:00:00.000Z",
+   "sentAt": "2026-07-02T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0334",
+   "contactId": "ct-29-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-02T22:00:00.000Z",
+   "sentAt": "2026-07-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0335",
+   "contactId": "ct-03-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-03T03:00:00.000Z",
+   "sentAt": "2026-07-02T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0336",
+   "contactId": "ct-27-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-03T08:00:00.000Z",
+   "sentAt": "2026-07-02T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0337",
+   "contactId": "ct-23-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-03T10:59:29.000Z"
+  },
+  {
+   "id": "tc-0338",
+   "contactId": "ct-13-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-03T15:14:01.000Z"
+  },
+  {
+   "id": "tc-0339",
+   "contactId": "ct-06-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-03T20:00:00.000Z",
+   "sentAt": "2026-07-03T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0340",
+   "contactId": "ct-12-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-04T00:00:07.000Z",
+   "sentAt": "2026-07-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0341",
+   "contactId": "ct-12-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-04T15:00:00.000Z",
+   "sentAt": "2026-07-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0342",
+   "contactId": "ct-22-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-04T23:01:30.000Z"
+  },
+  {
+   "id": "tc-0343",
+   "contactId": "ct-22-4",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-07-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0344",
+   "contactId": "ct-13-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-05T03:00:00.000Z",
+   "sentAt": "2026-07-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0345",
+   "contactId": "ct-11-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-05T14:00:00.000Z",
+   "sentAt": "2026-07-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0346",
+   "contactId": "ct-14-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-07T00:00:07.000Z",
+   "sentAt": "2026-07-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0347",
+   "contactId": "ct-24-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-07T04:00:00.000Z",
+   "sentAt": "2026-07-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0348",
+   "contactId": "ct-19-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-07T06:00:00.000Z",
+   "sentAt": "2026-07-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0349",
+   "contactId": "ct-14-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-08T00:00:00.000Z",
+   "sentAt": "2026-07-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0350",
+   "contactId": "ct-22-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-08T00:00:05.000Z",
+   "sentAt": "2026-07-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0351",
+   "contactId": "ct-26-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-08T05:58:17.000Z"
+  },
+  {
+   "id": "tc-0352",
+   "contactId": "ct-22-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-08T13:00:00.000Z",
+   "sentAt": "2026-07-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0353",
+   "contactId": "ct-25-2",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-07-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0354",
+   "contactId": "ct-09-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-09T03:00:00.000Z",
+   "sentAt": "2026-07-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0355",
+   "contactId": "ct-17-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-09T09:00:00.000Z",
+   "sentAt": "2026-07-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0356",
+   "contactId": "ct-31-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-10T00:00:07.000Z",
+   "sentAt": "2026-07-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0357",
+   "contactId": "ct-32-5",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-07-10T03:17:44.000Z"
+  },
+  {
+   "id": "tc-0358",
+   "contactId": "ct-03-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-10T08:27:23.000Z"
+  },
+  {
+   "id": "tc-0359",
+   "contactId": "ct-15-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-10T09:00:00.000Z",
+   "sentAt": "2026-07-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0360",
+   "contactId": "ct-27-2",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-07-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0361",
+   "contactId": "ct-12-6",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-11T05:28:13.000Z"
+  },
+  {
+   "id": "tc-0362",
+   "contactId": "ct-21-4",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-07-11T12:49:08.000Z"
+  },
+  {
+   "id": "tc-0363",
+   "contactId": "ct-31-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-11T23:00:00.000Z",
+   "sentAt": "2026-07-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0364",
+   "contactId": "ct-28-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-12T16:00:00.000Z",
+   "sentAt": "2026-07-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0365",
+   "contactId": "ct-08-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-12T18:00:00.000Z",
+   "sentAt": "2026-07-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0366",
+   "contactId": "ct-29-3",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-07-13T00:00:00.000Z",
+   "botFlag": true
+  },
+  {
+   "id": "tc-0367",
+   "contactId": "ct-20-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-13T13:00:00.000Z",
+   "sentAt": "2026-07-13T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0368",
+   "contactId": "ct-21-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-13T22:00:00.000Z",
+   "sentAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0369",
+   "contactId": "ct-05-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-14T00:00:05.000Z",
+   "sentAt": "2026-07-14T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0370",
+   "contactId": "ct-06-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-14T12:00:00.000Z",
+   "sentAt": "2026-07-13T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0371",
+   "contactId": "ct-16-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-15T01:50:33.000Z"
+  },
+  {
+   "id": "tc-0372",
+   "contactId": "ct-11-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-15T19:00:00.000Z",
+   "sentAt": "2026-07-14T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0373",
+   "contactId": "ct-05-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-15T20:00:00.000Z",
+   "sentAt": "2026-07-14T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0374",
+   "contactId": "ct-17-5",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-07-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0375",
+   "contactId": "ct-07-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-16T00:00:04.000Z",
+   "sentAt": "2026-07-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0376",
+   "contactId": "ct-20-6",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-16T02:09:20.000Z"
+  },
+  {
+   "id": "tc-0377",
+   "contactId": "ct-01-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-16T08:00:00.000Z",
+   "sentAt": "2026-07-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0378",
+   "contactId": "ct-07-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-16T19:00:00.000Z",
+   "sentAt": "2026-07-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0379",
+   "contactId": "ct-03-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-17T00:00:00.000Z",
+   "sentAt": "2026-07-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0380",
+   "contactId": "ct-09-7",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-07-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0381",
+   "contactId": "ct-14-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-17T15:00:00.000Z",
+   "sentAt": "2026-07-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0382",
+   "contactId": "ct-26-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-17T19:00:00.000Z",
+   "sentAt": "2026-07-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0383",
+   "contactId": "ct-19-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-18T00:00:03.000Z",
+   "sentAt": "2026-07-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0384",
+   "contactId": "ct-19-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-18T07:00:00.000Z",
+   "sentAt": "2026-07-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0385",
+   "contactId": "ct-19-1",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-07-19T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0386",
+   "contactId": "ct-13-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-19T06:00:00.000Z",
+   "sentAt": "2026-07-19T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0387",
+   "contactId": "ct-11-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-19T10:00:47.000Z"
+  },
+  {
+   "id": "tc-0388",
+   "contactId": "ct-17-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-20T05:00:00.000Z",
+   "sentAt": "2026-07-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0389",
+   "contactId": "ct-28-5",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-20T10:00:54.000Z"
+  },
+  {
+   "id": "tc-0390",
+   "contactId": "ct-18-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-20T13:00:00.000Z",
+   "sentAt": "2026-07-19T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0391",
+   "contactId": "ct-22-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-21T04:00:00.000Z",
+   "sentAt": "2026-07-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0392",
+   "contactId": "ct-12-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-21T06:00:00.000Z",
+   "sentAt": "2026-07-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0393",
+   "contactId": "ct-02-2",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-07-21T20:04:40.000Z"
+  },
+  {
+   "id": "tc-0394",
+   "contactId": "ct-10-4",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-21T22:29:16.000Z"
+  },
+  {
+   "id": "tc-0395",
+   "contactId": "ct-25-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-22T12:22:47.000Z"
+  },
+  {
+   "id": "tc-0396",
+   "contactId": "ct-31-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-22T16:00:00.000Z",
+   "sentAt": "2026-07-22T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0397",
+   "contactId": "ct-09-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-23T23:00:00.000Z",
+   "sentAt": "2026-07-22T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0398",
+   "contactId": "ct-07-4",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-24T01:25:56.000Z"
+  },
+  {
+   "id": "tc-0399",
+   "contactId": "ct-10-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-25T20:00:00.000Z",
+   "sentAt": "2026-07-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0400",
+   "contactId": "ct-07-2",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-07-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0401",
+   "contactId": "ct-16-3",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-07-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0402",
+   "contactId": "ct-31-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-28T06:03:42.000Z"
+  },
+  {
+   "id": "tc-0403",
+   "contactId": "ct-18-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-28T17:00:00.000Z",
+   "sentAt": "2026-07-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0404",
+   "contactId": "ct-24-2",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-07-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0405",
+   "contactId": "ct-27-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-29T00:00:05.000Z",
+   "sentAt": "2026-07-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0406",
+   "contactId": "ct-27-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-29T17:00:00.000Z",
+   "sentAt": "2026-07-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0407",
+   "contactId": "ct-07-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-29T23:00:00.000Z",
+   "sentAt": "2026-07-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0408",
+   "contactId": "ct-13-3",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-07-30T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0409",
+   "contactId": "ct-17-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-30T13:00:00.000Z",
+   "sentAt": "2026-07-30T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0410",
+   "contactId": "ct-22-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-07-31T00:00:07.000Z",
+   "sentAt": "2026-07-31T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0411",
+   "contactId": "ct-06-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-07-31T21:42:24.000Z"
+  },
+  {
+   "id": "tc-0412",
+   "contactId": "ct-01-2",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-08-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0413",
+   "contactId": "ct-22-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-01T17:00:00.000Z",
+   "sentAt": "2026-07-31T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0414",
+   "contactId": "ct-13-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-08-02T06:37:23.000Z"
+  },
+  {
+   "id": "tc-0415",
+   "contactId": "ct-15-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-02T07:00:00.000Z",
+   "sentAt": "2026-08-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0416",
+   "contactId": "ct-29-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-02T15:00:00.000Z",
+   "sentAt": "2026-08-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0417",
+   "contactId": "ct-08-4",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-08-02T19:19:41.000Z"
+  },
+  {
+   "id": "tc-0418",
+   "contactId": "ct-12-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-03T18:00:00.000Z",
+   "sentAt": "2026-08-03T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0419",
+   "contactId": "ct-23-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-03T21:00:00.000Z",
+   "sentAt": "2026-08-03T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0420",
+   "contactId": "ct-09-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-08-03T22:56:04.000Z"
+  },
+  {
+   "id": "tc-0421",
+   "contactId": "ct-09-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-08-03T22:56:04.000Z"
+  },
+  {
+   "id": "tc-0422",
+   "contactId": "ct-30-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-04T00:00:02.000Z",
+   "sentAt": "2026-08-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0423",
+   "contactId": "ct-30-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-05T23:00:00.000Z",
+   "sentAt": "2026-08-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0424",
+   "contactId": "ct-14-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-06T00:00:00.000Z",
+   "autoReply": true
+  },
+  {
+   "id": "tc-0425",
+   "contactId": "ct-10-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-06T06:00:00.000Z",
+   "sentAt": "2026-08-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0426",
+   "contactId": "ct-11-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-07T00:00:03.000Z",
+   "sentAt": "2026-08-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0427",
+   "contactId": "ct-09-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-07T04:00:00.000Z",
+   "sentAt": "2026-08-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0428",
+   "contactId": "ct-19-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-07T11:00:00.000Z",
+   "sentAt": "2026-08-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0429",
+   "contactId": "ct-31-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-07T13:00:00.000Z",
+   "sentAt": "2026-08-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0430",
+   "contactId": "ct-11-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-08T03:00:00.000Z",
+   "sentAt": "2026-08-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0431",
+   "contactId": "ct-21-2",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-08-08T06:18:30.000Z"
+  },
+  {
+   "id": "tc-0432",
+   "contactId": "ct-01-4",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-08-08T08:30:13.000Z"
+  },
+  {
+   "id": "tc-0433",
+   "contactId": "ct-07-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-08T10:00:00.000Z",
+   "sentAt": "2026-08-07T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0434",
+   "contactId": "ct-19-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-08-08T21:45:31.000Z"
+  },
+  {
+   "id": "tc-0435",
+   "contactId": "ct-14-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-09T13:00:00.000Z",
+   "sentAt": "2026-08-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0436",
+   "contactId": "ct-04-2",
+   "type": "paid",
+   "program": "Paid search: DAM software",
+   "at": "2026-08-11T07:35:59.000Z"
+  },
+  {
+   "id": "tc-0437",
+   "contactId": "ct-06-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-11T08:00:00.000Z",
+   "sentAt": "2026-08-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0438",
+   "contactId": "ct-27-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-12T00:00:06.000Z",
+   "sentAt": "2026-08-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0439",
+   "contactId": "ct-23-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-12T01:00:00.000Z",
+   "sentAt": "2026-08-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0440",
+   "contactId": "ct-16-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-12T10:00:00.000Z",
+   "sentAt": "2026-08-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0441",
+   "contactId": "ct-21-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-12T10:00:00.000Z",
+   "sentAt": "2026-08-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0442",
+   "contactId": "ct-22-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-12T12:00:00.000Z",
+   "sentAt": "2026-08-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0443",
+   "contactId": "ct-12-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-13T00:00:04.000Z",
+   "sentAt": "2026-08-13T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0444",
+   "contactId": "ct-27-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-13T01:00:00.000Z",
+   "sentAt": "2026-08-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0445",
+   "contactId": "ct-12-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-13T22:00:00.000Z",
+   "sentAt": "2026-08-13T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0446",
+   "contactId": "ct-18-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-14T18:00:00.000Z",
+   "sentAt": "2026-08-13T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0447",
+   "contactId": "ct-16-1",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-08-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0448",
+   "contactId": "ct-13-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-15T02:00:00.000Z",
+   "sentAt": "2026-08-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0449",
+   "contactId": "ct-02-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-16T00:00:07.000Z",
+   "sentAt": "2026-08-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0450",
+   "contactId": "ct-29-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-08-16T15:43:11.000Z"
+  },
+  {
+   "id": "tc-0451",
+   "contactId": "ct-02-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-16T18:00:00.000Z",
+   "sentAt": "2026-08-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0452",
+   "contactId": "ct-24-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-16T19:00:00.000Z",
+   "sentAt": "2026-08-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0453",
+   "contactId": "ct-18-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-08-17T10:25:15.000Z"
+  },
+  {
+   "id": "tc-0454",
+   "contactId": "ct-30-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-08-17T15:46:55.000Z"
+  },
+  {
+   "id": "tc-0455",
+   "contactId": "ct-10-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-17T19:00:00.000Z",
+   "sentAt": "2026-08-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0456",
+   "contactId": "ct-05-7",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-08-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0457",
+   "contactId": "ct-23-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-08-18T08:02:06.000Z"
+  },
+  {
+   "id": "tc-0458",
+   "contactId": "ct-20-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-18T10:00:00.000Z",
+   "sentAt": "2026-08-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0459",
+   "contactId": "ct-30-6",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-08-19T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0460",
+   "contactId": "ct-31-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-19T04:00:00.000Z",
+   "sentAt": "2026-08-19T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0461",
+   "contactId": "ct-15-5",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-08-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0462",
+   "contactId": "ct-14-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-20T10:00:00.000Z",
+   "sentAt": "2026-08-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0463",
+   "contactId": "ct-30-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-20T11:00:00.000Z",
+   "sentAt": "2026-08-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0464",
+   "contactId": "ct-11-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-21T23:00:00.000Z",
+   "sentAt": "2026-08-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0465",
+   "contactId": "ct-19-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-21T23:00:00.000Z",
+   "sentAt": "2026-08-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0466",
+   "contactId": "ct-25-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-24T03:00:00.000Z",
+   "sentAt": "2026-08-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0467",
+   "contactId": "ct-10-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-25T00:00:02.000Z",
+   "sentAt": "2026-08-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0468",
+   "contactId": "ct-18-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-25T00:00:02.000Z",
+   "sentAt": "2026-08-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0469",
+   "contactId": "ct-10-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-25T12:00:00.000Z",
+   "sentAt": "2026-08-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0470",
+   "contactId": "ct-05-4",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-08-25T12:00:58.000Z"
+  },
+  {
+   "id": "tc-0471",
+   "contactId": "ct-18-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-26T15:00:00.000Z",
+   "sentAt": "2026-08-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0472",
+   "contactId": "ct-16-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-27T15:00:00.000Z",
+   "sentAt": "2026-08-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0473",
+   "contactId": "ct-21-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-28T00:00:04.000Z",
+   "sentAt": "2026-08-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0474",
+   "contactId": "ct-24-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-28T00:00:06.000Z",
+   "sentAt": "2026-08-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0475",
+   "contactId": "ct-12-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-28T00:00:08.000Z",
+   "sentAt": "2026-08-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0476",
+   "contactId": "ct-16-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-08-28T00:25:00.000Z"
+  },
+  {
+   "id": "tc-0477",
+   "contactId": "ct-24-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-28T01:00:00.000Z",
+   "sentAt": "2026-08-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0478",
+   "contactId": "ct-12-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-28T02:00:00.000Z",
+   "sentAt": "2026-08-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0479",
+   "contactId": "ct-14-3",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-08-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0480",
+   "contactId": "ct-21-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-29T10:00:00.000Z",
+   "sentAt": "2026-08-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0481",
+   "contactId": "ct-27-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-08-29T12:40:44.000Z"
+  },
+  {
+   "id": "tc-0482",
+   "contactId": "ct-27-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-08-29T12:40:44.000Z"
+  },
+  {
+   "id": "tc-0483",
+   "contactId": "ct-01-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-29T18:00:00.000Z",
+   "sentAt": "2026-08-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0484",
+   "contactId": "ct-15-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-31T04:00:00.000Z",
+   "sentAt": "2026-08-31T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0485",
+   "contactId": "ct-11-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-31T13:00:00.000Z",
+   "sentAt": "2026-08-31T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0486",
+   "contactId": "ct-30-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-31T16:00:00.000Z",
+   "sentAt": "2026-08-30T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0487",
+   "contactId": "ct-20-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-08-31T22:00:00.000Z",
+   "sentAt": "2026-08-30T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0488",
+   "contactId": "ct-15-5",
+   "type": "web",
+   "program": "Web: pricing page",
+   "at": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0489",
+   "contactId": "ct-15-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-09-01T23:21:40.000Z"
+  },
+  {
+   "id": "tc-0490",
+   "contactId": "ct-26-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-02T12:00:04.000Z",
+   "sentAt": "2026-09-02T12:00:00.000Z"
+  },
+  {
+   "id": "tc-0491",
+   "contactId": "ct-13-4",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-09-03T01:44:28.000Z"
+  },
+  {
+   "id": "tc-0492",
+   "contactId": "ct-17-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-03T11:00:00.000Z",
+   "sentAt": "2026-09-02T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0493",
+   "contactId": "ct-23-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-03T14:00:00.000Z",
+   "sentAt": "2026-09-02T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0494",
+   "contactId": "ct-25-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-05T00:00:07.000Z",
+   "sentAt": "2026-09-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0495",
+   "contactId": "ct-19-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-05T10:00:00.000Z",
+   "sentAt": "2026-09-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0496",
+   "contactId": "ct-19-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-09-06T01:52:10.000Z"
+  },
+  {
+   "id": "tc-0497",
+   "contactId": "ct-19-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-09-06T01:52:10.000Z"
+  },
+  {
+   "id": "tc-0498",
+   "contactId": "ct-08-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-06T13:00:00.000Z",
+   "sentAt": "2026-09-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0499",
+   "contactId": "ct-22-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-06T14:00:00.000Z",
+   "sentAt": "2026-09-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0500",
+   "contactId": "ct-25-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-06T18:00:00.000Z",
+   "sentAt": "2026-09-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0501",
+   "contactId": "ct-10-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-07T18:00:00.000Z",
+   "sentAt": "2026-09-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0502",
+   "contactId": "ct-07-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-09T01:00:00.000Z",
+   "sentAt": "2026-09-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0503",
+   "contactId": "ct-06-1",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-09-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0504",
+   "contactId": "ct-19-1",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-09-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0505",
+   "contactId": "ct-24-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-10T12:00:00.000Z",
+   "sentAt": "2026-09-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0506",
+   "contactId": "ct-03-4",
+   "type": "web",
+   "program": "Web: pricing page",
+   "at": "2026-09-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0507",
+   "contactId": "ct-17-1",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-09-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0508",
+   "contactId": "ct-11-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-11T07:00:00.000Z",
+   "sentAt": "2026-09-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0509",
+   "contactId": "ct-14-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-11T09:00:00.000Z",
+   "sentAt": "2026-09-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0510",
+   "contactId": "ct-27-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-11T22:00:00.000Z",
+   "sentAt": "2026-09-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0511",
+   "contactId": "ct-29-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-12T20:00:00.000Z",
+   "sentAt": "2026-09-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0512",
+   "contactId": "ct-10-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-09-13T10:48:18.000Z"
+  },
+  {
+   "id": "tc-0513",
+   "contactId": "ct-31-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-13T17:00:00.000Z",
+   "sentAt": "2026-09-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0514",
+   "contactId": "ct-07-3",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-09-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0515",
+   "contactId": "ct-02-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-15T00:00:02.000Z",
+   "sentAt": "2026-09-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0516",
+   "contactId": "ct-02-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-16T00:00:00.000Z",
+   "sentAt": "2026-09-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0517",
+   "contactId": "ct-32-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-16T00:00:05.000Z",
+   "sentAt": "2026-09-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0518",
+   "contactId": "ct-32-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-16T12:00:00.000Z",
+   "sentAt": "2026-09-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0519",
+   "contactId": "ct-10-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-16T12:00:04.000Z",
+   "sentAt": "2026-09-16T12:00:00.000Z"
+  },
+  {
+   "id": "tc-0520",
+   "contactId": "ct-08-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-17T00:00:03.000Z",
+   "sentAt": "2026-09-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0521",
+   "contactId": "ct-12-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-17T03:00:00.000Z",
+   "sentAt": "2026-09-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0522",
+   "contactId": "ct-11-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-09-17T04:52:31.000Z"
+  },
+  {
+   "id": "tc-0523",
+   "contactId": "ct-11-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-09-17T04:52:31.000Z"
+  },
+  {
+   "id": "tc-0524",
+   "contactId": "ct-13-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-17T10:00:00.000Z",
+   "sentAt": "2026-09-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0525",
+   "contactId": "ct-04-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-17T14:00:00.000Z",
+   "sentAt": "2026-09-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0526",
+   "contactId": "ct-08-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-18T11:00:00.000Z",
+   "sentAt": "2026-09-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0527",
+   "contactId": "ct-17-6",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-09-19T00:05:24.000Z"
+  },
+  {
+   "id": "tc-0528",
+   "contactId": "ct-17-6",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-09-19T00:05:24.000Z"
+  },
+  {
+   "id": "tc-0529",
+   "contactId": "ct-23-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-19T05:00:00.000Z",
+   "sentAt": "2026-09-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0530",
+   "contactId": "ct-07-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-19T20:00:00.000Z",
+   "sentAt": "2026-09-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0531",
+   "contactId": "ct-09-3",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-09-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0532",
+   "contactId": "ct-11-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-20T21:00:00.000Z",
+   "sentAt": "2026-09-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0533",
+   "contactId": "ct-28-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-21T07:00:00.000Z",
+   "sentAt": "2026-09-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0534",
+   "contactId": "ct-27-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-22T00:00:02.000Z",
+   "sentAt": "2026-09-22T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0535",
+   "contactId": "ct-22-7",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-09-23T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0536",
+   "contactId": "ct-27-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-23T21:00:00.000Z",
+   "sentAt": "2026-09-22T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0537",
+   "contactId": "ct-21-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-25T00:00:07.000Z",
+   "sentAt": "2026-09-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0538",
+   "contactId": "ct-30-8",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-26T00:00:05.000Z",
+   "sentAt": "2026-09-26T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0539",
+   "contactId": "ct-29-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-26T03:00:00.000Z",
+   "sentAt": "2026-09-26T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0540",
+   "contactId": "ct-21-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-26T21:00:00.000Z",
+   "sentAt": "2026-09-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0541",
+   "contactId": "ct-30-2",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-09-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0542",
+   "contactId": "ct-07-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-09-27T03:25:17.000Z"
+  },
+  {
+   "id": "tc-0543",
+   "contactId": "ct-30-8",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-27T16:00:00.000Z",
+   "sentAt": "2026-09-26T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0544",
+   "contactId": "ct-32-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-27T23:00:00.000Z",
+   "sentAt": "2026-09-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0545",
+   "contactId": "ct-17-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-28T00:00:06.000Z",
+   "sentAt": "2026-09-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0546",
+   "contactId": "ct-17-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-28T14:00:00.000Z",
+   "sentAt": "2026-09-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0547",
+   "contactId": "ct-07-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-09-29T22:00:00.000Z",
+   "sentAt": "2026-09-28T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0548",
+   "contactId": "ct-06-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-01T00:00:00.000Z",
+   "sentAt": "2026-09-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0549",
+   "contactId": "ct-31-5",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-10-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0550",
+   "contactId": "ct-04-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-01T00:00:07.000Z",
+   "sentAt": "2026-10-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0551",
+   "contactId": "ct-31-4",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-10-01T02:20:12.000Z"
+  },
+  {
+   "id": "tc-0552",
+   "contactId": "ct-18-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-02T00:00:03.000Z",
+   "sentAt": "2026-10-02T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0553",
+   "contactId": "ct-13-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-02T01:00:00.000Z",
+   "sentAt": "2026-10-02T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0554",
+   "contactId": "ct-04-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-02T05:00:00.000Z",
+   "sentAt": "2026-10-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0555",
+   "contactId": "ct-22-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-03T06:00:00.000Z",
+   "sentAt": "2026-10-02T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0556",
+   "contactId": "ct-18-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-04T00:00:00.000Z",
+   "sentAt": "2026-10-02T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0557",
+   "contactId": "ct-23-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-05T03:00:00.000Z",
+   "sentAt": "2026-10-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0558",
+   "contactId": "ct-04-1",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-10-05T17:31:41.000Z"
+  },
+  {
+   "id": "tc-0559",
+   "contactId": "ct-04-1",
+   "type": "content",
+   "program": "Guide: DAM buyer checklist",
+   "at": "2026-10-05T17:31:41.000Z"
+  },
+  {
+   "id": "tc-0560",
+   "contactId": "ct-24-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-05T19:00:00.000Z",
+   "sentAt": "2026-10-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0561",
+   "contactId": "ct-28-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-06T00:00:00.000Z",
+   "sentAt": "2026-10-04T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0562",
+   "contactId": "ct-27-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-06T00:00:02.000Z",
+   "sentAt": "2026-10-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0563",
+   "contactId": "ct-27-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-07T11:00:00.000Z",
+   "sentAt": "2026-10-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0564",
+   "contactId": "ct-04-2",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-10-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0565",
+   "contactId": "ct-19-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-10-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0566",
+   "contactId": "ct-31-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-08T00:00:04.000Z",
+   "sentAt": "2026-10-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0567",
+   "contactId": "ct-31-2",
+   "type": "web",
+   "program": "Web: pricing page",
+   "at": "2026-10-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0568",
+   "contactId": "ct-24-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-09T12:00:04.000Z",
+   "sentAt": "2026-10-09T12:00:00.000Z"
+  },
+  {
+   "id": "tc-0569",
+   "contactId": "ct-31-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-09T19:00:00.000Z",
+   "sentAt": "2026-10-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0570",
+   "contactId": "ct-02-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-10T00:00:08.000Z",
+   "sentAt": "2026-10-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0571",
+   "contactId": "ct-02-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-10T02:00:00.000Z",
+   "sentAt": "2026-10-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0572",
+   "contactId": "ct-29-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-10T02:00:00.000Z",
+   "sentAt": "2026-10-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0573",
+   "contactId": "ct-22-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-10-10T19:57:55.000Z"
+  },
+  {
+   "id": "tc-0574",
+   "contactId": "ct-19-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-11T14:00:00.000Z",
+   "sentAt": "2026-10-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0575",
+   "contactId": "ct-09-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-10-12T02:56:11.000Z"
+  },
+  {
+   "id": "tc-0576",
+   "contactId": "ct-21-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-12T13:00:00.000Z",
+   "sentAt": "2026-10-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0577",
+   "contactId": "ct-17-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-12T18:00:00.000Z",
+   "sentAt": "2026-10-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0578",
+   "contactId": "ct-09-7",
+   "type": "web",
+   "program": "Web: pricing page",
+   "at": "2026-10-13T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0579",
+   "contactId": "ct-07-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-13T10:00:00.000Z",
+   "sentAt": "2026-10-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0580",
+   "contactId": "ct-18-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-13T20:00:00.000Z",
+   "sentAt": "2026-10-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0581",
+   "contactId": "ct-07-2",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-10-14T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0582",
+   "contactId": "ct-18-2",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-10-14T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0583",
+   "contactId": "ct-22-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-14T01:00:00.000Z",
+   "sentAt": "2026-10-13T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0584",
+   "contactId": "ct-12-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-16T00:00:06.000Z",
+   "sentAt": "2026-10-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0585",
+   "contactId": "ct-06-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-16T05:00:00.000Z",
+   "sentAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0586",
+   "contactId": "ct-12-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-16T23:00:00.000Z",
+   "sentAt": "2026-10-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0587",
+   "contactId": "ct-17-5",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-10-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0588",
+   "contactId": "ct-27-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-17T19:00:00.000Z",
+   "sentAt": "2026-10-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0589",
+   "contactId": "ct-18-1",
+   "type": "web",
+   "program": "Web: pricing page",
+   "at": "2026-10-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0590",
+   "contactId": "ct-18-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-18T12:00:04.000Z",
+   "sentAt": "2026-10-18T12:00:00.000Z"
+  },
+  {
+   "id": "tc-0591",
+   "contactId": "ct-08-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-19T07:00:00.000Z",
+   "sentAt": "2026-10-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0592",
+   "contactId": "ct-05-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-20T02:00:00.000Z",
+   "sentAt": "2026-10-20T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0593",
+   "contactId": "ct-27-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-21T12:00:04.000Z",
+   "sentAt": "2026-10-21T12:00:00.000Z"
+  },
+  {
+   "id": "tc-0594",
+   "contactId": "ct-17-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-21T18:00:00.000Z",
+   "sentAt": "2026-10-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0595",
+   "contactId": "ct-22-3",
+   "type": "web",
+   "program": "Web: pricing page",
+   "at": "2026-10-22T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0596",
+   "contactId": "ct-19-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-22T01:00:00.000Z",
+   "sentAt": "2026-10-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0597",
+   "contactId": "ct-16-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-22T09:00:00.000Z",
+   "sentAt": "2026-10-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0598",
+   "contactId": "ct-30-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-23T02:00:00.000Z",
+   "sentAt": "2026-10-22T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0599",
+   "contactId": "ct-04-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-24T00:00:03.000Z",
+   "sentAt": "2026-10-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0600",
+   "contactId": "ct-04-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-24T17:00:00.000Z",
+   "sentAt": "2026-10-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0601",
+   "contactId": "ct-04-3",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-10-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0602",
+   "contactId": "ct-23-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-25T22:00:00.000Z",
+   "sentAt": "2026-10-24T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0603",
+   "contactId": "ct-04-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-10-26T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0604",
+   "contactId": "ct-29-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-10-26T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0605",
+   "contactId": "ct-32-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-26T00:00:00.000Z",
+   "autoReply": true
+  },
+  {
+   "id": "tc-0606",
+   "contactId": "ct-11-5",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-10-27T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0607",
+   "contactId": "ct-11-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-29T00:00:08.000Z",
+   "sentAt": "2026-10-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0608",
+   "contactId": "ct-11-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-29T15:00:00.000Z",
+   "sentAt": "2026-10-29T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0609",
+   "contactId": "ct-19-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-10-30T10:43:45.000Z"
+  },
+  {
+   "id": "tc-0610",
+   "contactId": "ct-07-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-31T04:00:00.000Z",
+   "sentAt": "2026-10-31T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0611",
+   "contactId": "ct-16-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-10-31T08:00:00.000Z",
+   "sentAt": "2026-10-30T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0612",
+   "contactId": "ct-02-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-02T15:00:00.000Z",
+   "sentAt": "2026-11-02T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0613",
+   "contactId": "ct-12-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-02T21:00:00.000Z",
+   "sentAt": "2026-11-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0614",
+   "contactId": "ct-13-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-02T22:00:00.000Z",
+   "sentAt": "2026-11-01T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0615",
+   "contactId": "ct-17-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-04T15:00:00.000Z",
+   "sentAt": "2026-11-03T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0616",
+   "contactId": "ct-16-1",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-11-04T23:40:42.000Z"
+  },
+  {
+   "id": "tc-0617",
+   "contactId": "ct-05-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-11-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0618",
+   "contactId": "ct-19-2",
+   "type": "abm",
+   "program": "ABM: global retail brands",
+   "at": "2026-11-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0619",
+   "contactId": "ct-30-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-05T22:00:00.000Z",
+   "sentAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0620",
+   "contactId": "ct-32-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-06T16:00:00.000Z",
+   "sentAt": "2026-11-06T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0621",
+   "contactId": "ct-21-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-08T00:00:06.000Z",
+   "sentAt": "2026-11-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0622",
+   "contactId": "ct-21-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-08T18:00:00.000Z",
+   "sentAt": "2026-11-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0623",
+   "contactId": "ct-32-3",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-11-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0624",
+   "contactId": "ct-23-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-09T05:00:00.000Z",
+   "sentAt": "2026-11-08T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0625",
+   "contactId": "ct-04-2",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-09T17:00:00.000Z",
+   "sentAt": "2026-11-09T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0626",
+   "contactId": "ct-13-1",
+   "type": "web",
+   "program": "Web: pricing page",
+   "at": "2026-11-10T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0627",
+   "contactId": "ct-11-2",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-11-10T18:53:28.000Z"
+  },
+  {
+   "id": "tc-0628",
+   "contactId": "ct-17-2",
+   "type": "web",
+   "program": "Web: pricing page",
+   "at": "2026-11-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0629",
+   "contactId": "ct-17-4",
+   "type": "webinar",
+   "program": "Webinar: Brand ops live",
+   "at": "2026-11-11T00:53:34.000Z"
+  },
+  {
+   "id": "tc-0630",
+   "contactId": "ct-12-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-12T09:00:00.000Z",
+   "sentAt": "2026-11-11T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0631",
+   "contactId": "ct-17-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-13T13:00:00.000Z",
+   "sentAt": "2026-11-12T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0632",
+   "contactId": "ct-32-1",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-11-14T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0633",
+   "contactId": "ct-17-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-14T12:00:04.000Z",
+   "sentAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+   "id": "tc-0634",
+   "contactId": "ct-02-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-14T20:00:00.000Z",
+   "sentAt": "2026-11-14T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0635",
+   "contactId": "ct-16-3",
+   "type": "web",
+   "program": "Web: pricing page",
+   "at": "2026-11-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0636",
+   "contactId": "ct-14-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-15T17:00:00.000Z",
+   "sentAt": "2026-11-15T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0637",
+   "contactId": "ct-06-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-16T11:00:00.000Z",
+   "sentAt": "2026-11-16T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0638",
+   "contactId": "ct-16-1",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-16T12:00:04.000Z",
+   "sentAt": "2026-11-16T12:00:00.000Z"
+  },
+  {
+   "id": "tc-0639",
+   "contactId": "ct-11-3",
+   "type": "web",
+   "program": "Web: pricing page",
+   "at": "2026-11-17T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0640",
+   "contactId": "ct-08-8",
+   "type": "paid",
+   "program": "LinkedIn paid: creative ops",
+   "at": "2026-11-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0641",
+   "contactId": "ct-14-4",
+   "type": "web",
+   "program": "Web: pricing page",
+   "at": "2026-11-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0642",
+   "contactId": "ct-30-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-18T00:00:03.000Z",
+   "sentAt": "2026-11-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0643",
+   "contactId": "ct-30-7",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-18T06:00:00.000Z",
+   "sentAt": "2026-11-18T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0644",
+   "contactId": "ct-05-6",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-19T22:00:00.000Z",
+   "sentAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0645",
+   "contactId": "ct-02-5",
+   "type": "event",
+   "program": "Digital Asset Summit 2026",
+   "at": "2026-11-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0646",
+   "contactId": "ct-21-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-21T00:00:06.000Z",
+   "sentAt": "2026-11-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0647",
+   "contactId": "ct-21-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-21T11:00:00.000Z",
+   "sentAt": "2026-11-21T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0648",
+   "contactId": "ct-05-2",
+   "type": "web",
+   "program": "Web: pricing page",
+   "at": "2026-11-22T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0649",
+   "contactId": "ct-14-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-25T00:00:06.000Z",
+   "sentAt": "2026-11-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0650",
+   "contactId": "ct-14-4",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-25T23:00:00.000Z",
+   "sentAt": "2026-11-25T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0651",
+   "contactId": "ct-12-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-26T00:00:08.000Z",
+   "sentAt": "2026-11-26T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0652",
+   "contactId": "ct-12-5",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-26T21:00:00.000Z",
+   "sentAt": "2026-11-26T00:00:00.000Z"
+  },
+  {
+   "id": "tc-0653",
+   "contactId": "ct-08-3",
+   "type": "email",
+   "program": "Nurture: asset reuse emails",
+   "at": "2026-11-28T05:00:00.000Z",
+   "sentAt": "2026-11-27T00:00:00.000Z"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "GET /account-info/v3/details": { "portalId": 12345678, "accountType": "DEVELOPER_TEST", "uiDomain": "app-na2.hubspot.com" },
+  "GET /crm/v3/pipelines/deals": { "results": [{ "id": "default", "label": "Sales Pipeline", "stages": [
+    { "id": "appointmentscheduled", "label": "Appointment Scheduled", "displayOrder": 0, "metadata": { "isClosed": "false", "probability": "0.2" } },
+    { "id": "qualifiedtobuy", "label": "Qualified To Buy", "displayOrder": 1, "metadata": { "isClosed": "false", "probability": "0.4" } },
+    { "id": "closedwon", "label": "Closed Won", "displayOrder": 5, "metadata": { "isClosed": "true", "probability": "1.0" } },
+    { "id": "closedlost", "label": "Closed Lost", "displayOrder": 6, "metadata": { "isClosed": "true", "probability": "0.0" } }
+  ] }] },
+  "deals": [
+    { "id": "901", "properties": { "dealname": "Real history deal", "amount": "120000", "dealstage": "closedwon", "pipeline": "default", "createdate": "2026-01-05T10:00:00.000Z", "closedate": "2026-04-01T10:00:00.000Z", "zz_demo_aa_stage_history": null, "zz_demo_aa_created_at": null },
+      "propertiesWithHistory": { "dealstage": [
+        { "value": "closedwon", "timestamp": "2026-04-01T10:00:00.000Z", "sourceType": "CRM_UI" },
+        { "value": "qualifiedtobuy", "timestamp": "2026-02-01T10:00:00.000Z", "sourceType": "CRM_UI" },
+        { "value": "appointmentscheduled", "timestamp": "2026-01-05T10:00:00.000Z", "sourceType": "CRM_UI" }
+      ] },
+      "associations": { "companies": { "results": [{ "id": "501", "type": "deal_to_company" }] } } },
+    { "id": "902", "properties": { "dealname": "zz-demo-Seeded deal", "amount": "80000", "dealstage": "qualifiedtobuy", "pipeline": "default", "createdate": "2026-12-06T21:00:00.000Z", "closedate": null,
+        "zz_demo_aa_stage_history": "[{\"stage\":\"appointmentscheduled\",\"at\":\"2026-03-01T00:00:00.000Z\"},{\"stage\":\"qualifiedtobuy\",\"at\":\"2026-05-01T00:00:00.000Z\"}]",
+        "zz_demo_aa_created_at": "2026-03-01T00:00:00.000Z" },
+      "propertiesWithHistory": { "dealstage": [{ "value": "qualifiedtobuy", "timestamp": "2026-12-06T21:00:00.000Z", "sourceType": "INTEGRATION" }] },
+      "associations": { "companies": { "results": [{ "id": "502", "type": "deal_to_company" }] } } },
+    { "id": "903", "properties": { "dealname": "No company", "amount": "50000", "dealstage": "appointmentscheduled", "pipeline": "default", "createdate": "2026-02-01T00:00:00.000Z" },
+      "propertiesWithHistory": { "dealstage": [{ "value": "appointmentscheduled", "timestamp": "2026-02-01T00:00:00.000Z" }] } }
+  ],
+  "POST /crm/v3/objects/companies/batch/read": { "status": "COMPLETE", "results": [
+    { "id": "501", "properties": { "name": "Acme", "domain": "acme.example.com" } },
+    { "id": "502", "properties": { "name": "zz-demo-Northwind Apparel", "domain": "zz-demo-northwind-apparel.example.com" } }
+  ] },
+  "POST /crm/v4/associations/companies/contacts/batch/read": { "status": "COMPLETE", "results": [
+    { "from": { "id": "501" }, "to": [{ "toObjectId": 701, "associationTypes": [{ "category": "HUBSPOT_DEFINED", "typeId": 280 }] }, { "toObjectId": 702, "associationTypes": [] }] },
+    { "from": { "id": "502" }, "to": [{ "toObjectId": 703, "associationTypes": [] }] }
+  ] },
+  "POST /crm/v3/objects/contacts/batch/read": { "status": "COMPLETE", "results": [
+    { "id": "701", "properties": { "email": "ana@acme.example.com", "firstname": "Ana", "lastname": "A", "jobtitle": "Marketing ops" } },
+    { "id": "702", "properties": { "email": "ben@acme.example.com", "firstname": "Ben", "lastname": "B", "jobtitle": null } },
+    { "id": "703", "properties": { "email": "kira@zz-demo-northwind-apparel.example.com", "firstname": "zz-demo-Kira", "lastname": "K", "jobtitle": "Brand director" } }
+  ] }
+}
